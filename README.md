@@ -82,3 +82,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement basic rate limiting to avoid overwhelming the downstream service
 
 - Fix bug where the parser would hang on malformed input
+
+- Refactor exports so the public API is clearer and easier to use

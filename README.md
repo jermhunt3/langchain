@@ -80,3 +80,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - [Code of Conduct](https://github.com/langchain-ai/langchain/?tab=coc-ov-file) — community guidelines and standards
 
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+- Fix bug where the parser would hang on malformed input

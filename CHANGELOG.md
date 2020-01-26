@@ -3,3 +3,6 @@
 
 ## 2020-01-24
 - Correct the comparison that was using the wrong operator
+
+## 2020-01-26
+- Fix race condition in the cache that could return stale data under load

@@ -86,3 +86,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor exports so the public API is clearer and easier to use
 
 - Improve logging so we can trace requests through the pipeline in production
+
+- Clean up leftover code from the previous implementation

@@ -2,3 +2,5 @@
 
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Adjust log level for noisy messages that were filling the logs

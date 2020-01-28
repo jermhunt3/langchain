@@ -6,3 +6,6 @@
 
 ## 2020-01-26
 - Fix race condition in the cache that could return stale data under load
+
+## 2020-01-28
+- Update the API docs with the new query parameters and examples

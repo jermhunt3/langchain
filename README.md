@@ -88,3 +88,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve logging so we can trace requests through the pipeline in production
 
 - Clean up leftover code from the previous implementation
+
+- Update dependencies and resolve compatibility warning from pytest

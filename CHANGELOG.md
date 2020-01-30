@@ -9,3 +9,6 @@
 
 ## 2020-01-28
 - Update the API docs with the new query parameters and examples
+
+## 2020-01-30
+- Clean up leftover code from the previous implementation

@@ -94,3 +94,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor utils to use a single source of truth for default values
 
 - Fix bug where the parser would hang on malformed input
+
+- Correct the formula used for calculating the backoff delay

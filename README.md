@@ -92,3 +92,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update dependencies and resolve compatibility warning from pytest
 
 - Refactor utils to use a single source of truth for default values
+
+- Fix bug where the parser would hang on malformed input

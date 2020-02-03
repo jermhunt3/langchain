@@ -8,3 +8,5 @@
 # Clean up leftover code from the previous implementation
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

@@ -6,3 +6,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Remove redundant check that was already covered by the validator
+
+# Correct the formula used for calculating the backoff delay

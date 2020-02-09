@@ -14,3 +14,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Remove the deprecated wrapper and use the library API directly

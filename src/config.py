@@ -8,3 +8,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Correct the formula used for calculating the backoff delay
+
+# Correct the logic that determined whether to use cache or not

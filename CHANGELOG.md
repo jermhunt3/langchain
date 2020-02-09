@@ -15,3 +15,6 @@
 
 ## 2020-01-30
 - Support environment-specific overrides via separate config files
+
+## 2020-02-09
+- Simplify the dependency injection so it's easier to mock in tests

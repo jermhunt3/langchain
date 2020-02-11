@@ -100,3 +100,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor utils to use a single source of truth for default values
 
 - Correct the docstring to match the actual behavior of the function
+
+- Update the changelog with the fixes included in this release

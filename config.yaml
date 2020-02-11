@@ -8,3 +8,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Handle missing optional field in the response without raising
+
+# Simplify the validation flow by reusing the same schema

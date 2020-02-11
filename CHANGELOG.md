@@ -18,3 +18,6 @@
 
 ## 2020-02-09
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2020-02-11
+- Remove the experimental feature that didn't make it into the release

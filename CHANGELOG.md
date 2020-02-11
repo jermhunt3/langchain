@@ -21,3 +21,6 @@
 
 ## 2020-02-11
 - Remove the experimental feature that didn't make it into the release
+
+## 2020-02-11
+- Support both relative and absolute paths for the config file

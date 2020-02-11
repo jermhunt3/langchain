@@ -98,3 +98,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the formula used for calculating the backoff delay
 
 - Refactor utils to use a single source of truth for default values
+
+- Correct the docstring to match the actual behavior of the function

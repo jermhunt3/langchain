@@ -16,3 +16,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Bump the Docker base image to get the latest security patches

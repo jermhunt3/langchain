@@ -104,3 +104,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update the changelog with the fixes included in this release
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Update the contributing guide with the new review process

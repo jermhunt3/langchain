@@ -27,3 +27,6 @@
 
 ## 2020-02-11
 - Refactor utils to use a single source of truth for default values
+
+## 2020-02-13
+- Simplify the validation flow by reusing the same schema

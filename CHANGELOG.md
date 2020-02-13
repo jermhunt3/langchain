@@ -30,3 +30,6 @@
 
 ## 2020-02-13
 - Simplify the validation flow by reusing the same schema
+
+## 2020-02-13
+- Update the API docs with the new query parameters and examples

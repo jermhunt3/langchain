@@ -12,3 +12,5 @@
 # Implement fallback to default value when config key is missing
 
 # Correct the formula used for calculating the backoff delay
+
+# Update the example config with all available options and comments

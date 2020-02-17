@@ -18,3 +18,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Bump the Docker base image to get the latest security patches
+
+# Add a smoke test that runs in CI to catch obvious regressions

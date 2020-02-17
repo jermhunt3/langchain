@@ -14,3 +14,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Handle the partial write case and retry the remaining bytes
+
+# Add a smoke test that runs in CI to catch obvious regressions

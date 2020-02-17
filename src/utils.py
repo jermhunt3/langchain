@@ -10,3 +10,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Adjust buffer size for the stream reader to reduce memory usage

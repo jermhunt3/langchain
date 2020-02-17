@@ -33,3 +33,6 @@
 
 ## 2020-02-13
 - Update the API docs with the new query parameters and examples
+
+## 2020-02-17
+- Fix the test that was flaky due to reliance on system time

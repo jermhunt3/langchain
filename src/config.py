@@ -16,3 +16,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Improve the CLI help text so it's clear how to use each option

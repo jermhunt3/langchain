@@ -20,3 +20,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Correct the formula used for calculating the backoff delay
+
+# Fix bug where the parser would hang on malformed input

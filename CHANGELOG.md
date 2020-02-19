@@ -42,3 +42,6 @@
 
 ## 2020-02-19
 - Handle missing optional field in the response without raising
+
+## 2020-02-19
+- Bump dependency to get the security fix for the reported CVE

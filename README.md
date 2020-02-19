@@ -108,3 +108,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update the contributing guide with the new review process
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Remove the temporary debug endpoint before the release

@@ -36,3 +36,6 @@
 
 ## 2020-02-17
 - Fix the test that was flaky due to reliance on system time
+
+## 2020-02-19
+- Clean up the commented-out code that was left from debugging

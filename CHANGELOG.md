@@ -39,3 +39,6 @@
 
 ## 2020-02-19
 - Clean up the commented-out code that was left from debugging
+
+## 2020-02-19
+- Handle missing optional field in the response without raising

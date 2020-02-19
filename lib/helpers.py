@@ -20,3 +20,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Clean up the TODO comments that were already addressed

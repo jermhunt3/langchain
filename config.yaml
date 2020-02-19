@@ -16,3 +16,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Update the license file and add the new third-party notices

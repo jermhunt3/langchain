@@ -18,3 +18,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Refactor the helper to accept an optional callback for progress
+
+# Correct the formula used for calculating the backoff delay

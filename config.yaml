@@ -18,3 +18,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Update the license file and add the new third-party notices
+
+# Adjust log level for noisy messages that were filling the logs

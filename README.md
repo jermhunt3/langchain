@@ -110,3 +110,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Remove the temporary debug endpoint before the release
+
+- Fix incorrect type hint that was causing mypy to fail in CI

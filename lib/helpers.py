@@ -22,3 +22,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Clean up the TODO comments that were already addressed
+
+# Update the contributing guide with the new review process

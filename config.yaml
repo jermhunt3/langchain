@@ -20,3 +20,5 @@
 # Update the license file and add the new third-party notices
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Improve the setup script to check for required tools before running

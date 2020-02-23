@@ -18,3 +18,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Adjust the pool size to match the actual concurrency we need

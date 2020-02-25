@@ -14,3 +14,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Improve the default config so it works out of the box for dev
+
+# Remove obsolete workaround now that the upstream bug is fixed

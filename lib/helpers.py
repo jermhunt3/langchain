@@ -24,3 +24,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Update the contributing guide with the new review process
+
+# Improve the error recovery when the database connection is lost

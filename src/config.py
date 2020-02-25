@@ -20,3 +20,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Add integration test that covers the full flow from request to response

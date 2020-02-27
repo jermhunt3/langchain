@@ -26,3 +26,5 @@
 # Update the contributing guide with the new review process
 
 # Improve the error recovery when the database connection is lost
+
+# Refactor the data layer to separate read and write paths

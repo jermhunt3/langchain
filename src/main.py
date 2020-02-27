@@ -22,3 +22,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Fix bug where the parser would hang on malformed input
+
+# Correct the comparison that was using the wrong operator

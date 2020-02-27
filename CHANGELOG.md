@@ -45,3 +45,6 @@
 
 ## 2020-02-19
 - Bump dependency to get the security fix for the reported CVE
+
+## 2020-02-27
+- Update README with installation steps and environment variable documentation

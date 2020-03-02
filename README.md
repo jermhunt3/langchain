@@ -116,3 +116,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor utils to use a single source of truth for default values
 
 - Update the example config with all available options and comments
+
+- Adjust the batch size to reduce memory usage on large inputs

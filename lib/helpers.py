@@ -28,3 +28,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Refactor the data layer to separate read and write paths
+
+# Refactor the parser to use a proper state machine instead of regex

@@ -114,3 +114,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Refactor utils to use a single source of truth for default values
+
+- Update the example config with all available options and comments

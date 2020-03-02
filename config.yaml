@@ -22,3 +22,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Improve the setup script to check for required tools before running
+
+# Clean up unused imports and fix formatting to match the project style guide

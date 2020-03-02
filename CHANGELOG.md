@@ -48,3 +48,6 @@
 
 ## 2020-02-27
 - Update README with installation steps and environment variable documentation
+
+## 2020-03-02
+- Clean up the test fixtures and move shared data to a single file

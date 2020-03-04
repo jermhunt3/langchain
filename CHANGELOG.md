@@ -51,3 +51,6 @@
 
 ## 2020-03-02
 - Clean up the test fixtures and move shared data to a single file
+
+## 2020-03-04
+- Remove hardcoded credentials and move to env-based configuration

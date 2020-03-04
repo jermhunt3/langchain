@@ -30,3 +30,5 @@
 # Refactor the data layer to separate read and write paths
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Handle the redirect response and follow it to get the final resource

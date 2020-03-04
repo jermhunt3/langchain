@@ -24,3 +24,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Correct the comparison that was using the wrong operator
+
+# Fix incorrect type hint that was causing mypy to fail in CI

@@ -32,3 +32,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Handle the redirect response and follow it to get the final resource
+
+# Fix bug where the parser would hang on malformed input

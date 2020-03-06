@@ -54,3 +54,6 @@
 
 ## 2020-03-04
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2020-03-06
+- Correct the timestamp format to use ISO 8601 for consistency

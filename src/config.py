@@ -22,3 +22,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Add integration test that covers the full flow from request to response
+
+# Clean up duplicate logic between the sync and async code paths

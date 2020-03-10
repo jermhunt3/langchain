@@ -24,3 +24,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Correct the default so it matches what the documentation says

@@ -30,3 +30,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Adjust the default concurrency limit based on load test results
+
+# Clean up the formatting and run the linter on the changed files

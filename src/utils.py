@@ -18,3 +18,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Support both relative and absolute paths for the config file

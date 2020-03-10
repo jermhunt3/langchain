@@ -34,3 +34,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Fix bug where the parser would hang on malformed input
+
+# Handle the duplicate key case by merging the values instead of failing

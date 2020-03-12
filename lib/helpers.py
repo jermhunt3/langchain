@@ -38,3 +38,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle missing optional field in the response without raising

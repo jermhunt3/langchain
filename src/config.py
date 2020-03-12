@@ -26,3 +26,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Correct the default so it matches what the documentation says
+
+# Remove obsolete workaround now that the upstream bug is fixed

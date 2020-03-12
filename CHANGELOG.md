@@ -60,3 +60,6 @@
 
 ## 2020-03-12
 - Refactor the helper to accept an optional callback for progress
+
+## 2020-03-12
+- Handle edge case when the response body is empty but status is 200

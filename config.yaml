@@ -32,3 +32,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Clean up the formatting and run the linter on the changed files
+
+# Support both relative and absolute paths for the config file

@@ -57,3 +57,6 @@
 
 ## 2020-03-06
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2020-03-12
+- Refactor the helper to accept an optional callback for progress

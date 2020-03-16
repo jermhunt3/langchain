@@ -34,3 +34,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Support both relative and absolute paths for the config file
+
+# Fix the test that was flaky due to reliance on system time

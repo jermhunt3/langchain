@@ -122,3 +122,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Support both relative and absolute paths for the config file
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Adjust default timeout value to prevent premature connection drops

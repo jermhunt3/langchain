@@ -24,3 +24,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Clean up leftover code from the previous implementation
+
+# Simplify the config merge logic so overrides are predictable

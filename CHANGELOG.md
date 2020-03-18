@@ -66,3 +66,6 @@
 
 ## 2020-03-18
 - Clean up duplicate logic between the sync and async code paths
+
+## 2020-03-18
+- Add a small delay between retries to avoid thundering herd

@@ -63,3 +63,6 @@
 
 ## 2020-03-12
 - Handle edge case when the response body is empty but status is 200
+
+## 2020-03-18
+- Clean up duplicate logic between the sync and async code paths

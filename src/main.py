@@ -26,3 +26,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Improve performance by caching the result of the expensive lookup

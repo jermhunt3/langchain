@@ -124,3 +124,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove the deprecated wrapper and use the library API directly
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Update the example config with all available options and comments

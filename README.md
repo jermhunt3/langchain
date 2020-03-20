@@ -128,3 +128,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update the example config with all available options and comments
 
 - Clean up the deprecated alias and point callers to the new name
+
+- Improve the CLI help text so it's clear how to use each option

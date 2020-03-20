@@ -28,3 +28,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Fix the off-by-one error in the date range iterator
+
+# Clean up leftover code from the previous implementation

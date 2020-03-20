@@ -72,3 +72,6 @@
 
 ## 2020-03-20
 - Correct typo in the error message shown when validation fails
+
+## 2020-03-20
+- Refactor the main entry point to make it easier to test

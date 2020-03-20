@@ -75,3 +75,6 @@
 
 ## 2020-03-20
 - Refactor the main entry point to make it easier to test
+
+## 2020-03-20
+- Fix the memory leak in the long-running worker process

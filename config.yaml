@@ -40,3 +40,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Handle the redirect response and follow it to get the final resource

@@ -28,3 +28,5 @@
 # Correct the default so it matches what the documentation says
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Implement a simple health check endpoint for the load balancer

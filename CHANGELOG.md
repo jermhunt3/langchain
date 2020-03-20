@@ -69,3 +69,6 @@
 
 ## 2020-03-18
 - Add a small delay between retries to avoid thundering herd
+
+## 2020-03-20
+- Correct typo in the error message shown when validation fails

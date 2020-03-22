@@ -42,3 +42,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Handle the redirect response and follow it to get the final resource
+
+# Add a comment explaining why we disable the linter on this line

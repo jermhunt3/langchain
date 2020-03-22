@@ -30,3 +30,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Implement a simple health check endpoint for the load balancer
+
+# Refactor the parser to use a proper state machine instead of regex

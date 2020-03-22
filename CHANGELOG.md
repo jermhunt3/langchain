@@ -78,3 +78,6 @@
 
 ## 2020-03-20
 - Fix the memory leak in the long-running worker process
+
+## 2020-03-22
+- Fix the test that was flaky due to reliance on system time

@@ -130,3 +130,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the deprecated alias and point callers to the new name
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Implement proper cleanup of resources when the process receives SIGTERM

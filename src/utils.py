@@ -32,3 +32,5 @@
 # Clean up leftover code from the previous implementation
 
 # Update the deployment docs with the new environment variables
+
+# Refactor the client to use async context manager for the session

@@ -40,3 +40,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Handle missing optional field in the response without raising
+
+# Handle the case when the external service returns an empty list

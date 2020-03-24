@@ -28,3 +28,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Improve performance by caching the result of the expensive lookup
+
+# Fix the off-by-one error in the date range iterator

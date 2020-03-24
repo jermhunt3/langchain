@@ -81,3 +81,6 @@
 
 ## 2020-03-22
 - Fix the test that was flaky due to reliance on system time
+
+## 2020-03-24
+- Support both relative and absolute paths for the config file

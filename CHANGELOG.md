@@ -87,3 +87,6 @@
 
 ## 2020-03-26
 - Implement fallback to default value when config key is missing
+
+## 2020-03-26
+- Improve the error recovery when the database connection is lost

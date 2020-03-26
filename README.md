@@ -132,3 +132,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve the CLI help text so it's clear how to use each option
 
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+- Add integration test that covers the full flow from request to response

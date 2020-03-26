@@ -84,3 +84,6 @@
 
 ## 2020-03-24
 - Support both relative and absolute paths for the config file
+
+## 2020-03-26
+- Implement fallback to default value when config key is missing

@@ -134,3 +134,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Add integration test that covers the full flow from request to response
+
+- Add integration tests for the new export endpoint

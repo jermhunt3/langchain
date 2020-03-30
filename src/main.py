@@ -32,3 +32,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Update the API docs with the new query parameters and examples
+
+# Improve the error recovery when the database connection is lost

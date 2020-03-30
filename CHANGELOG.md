@@ -90,3 +90,6 @@
 
 ## 2020-03-26
 - Improve the error recovery when the database connection is lost
+
+## 2020-03-30
+- Refactor the data layer to separate read and write paths

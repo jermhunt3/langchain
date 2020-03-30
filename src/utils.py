@@ -36,3 +36,5 @@
 # Refactor the client to use async context manager for the session
 
 # Bump the tool version and update the pre-commit hook config
+
+# Adjust the batch size to reduce memory usage on large inputs

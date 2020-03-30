@@ -36,3 +36,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Support both relative and absolute paths for the config file
+
+# Fix the memory leak in the long-running worker process

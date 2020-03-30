@@ -136,3 +136,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add integration test that covers the full flow from request to response
 
 - Add integration tests for the new export endpoint
+
+- Add proper error handling for invalid config so the app doesn't crash on startup

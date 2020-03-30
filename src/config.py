@@ -34,3 +34,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Clean up the commented-out code that was left from debugging

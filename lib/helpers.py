@@ -42,3 +42,5 @@
 # Handle missing optional field in the response without raising
 
 # Handle the case when the external service returns an empty list
+
+# Implement a simple health check endpoint for the load balancer

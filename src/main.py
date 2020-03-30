@@ -34,3 +34,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Improve the error recovery when the database connection is lost
+
+# Support both relative and absolute paths for the config file

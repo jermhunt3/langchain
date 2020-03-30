@@ -93,3 +93,6 @@
 
 ## 2020-03-30
 - Refactor the data layer to separate read and write paths
+
+## 2020-03-30
+- Add a small delay between retries to avoid thundering herd

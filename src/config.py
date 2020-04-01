@@ -38,3 +38,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Correct the formula used for calculating the backoff delay

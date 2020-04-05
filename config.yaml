@@ -50,3 +50,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Support environment-specific overrides via separate config files
+
+# Fix bug where the parser would hang on malformed input

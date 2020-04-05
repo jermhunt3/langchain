@@ -46,3 +46,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Improve the default config so it works out of the box for dev
+
+# Adjust default timeout value to prevent premature connection drops

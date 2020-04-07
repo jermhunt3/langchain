@@ -38,3 +38,5 @@
 # Support both relative and absolute paths for the config file
 
 # Fix the memory leak in the long-running worker process
+
+# Simplify the auth flow by using a single token source

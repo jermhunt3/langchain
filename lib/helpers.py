@@ -48,3 +48,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Add a unit test for the edge case when the list is empty

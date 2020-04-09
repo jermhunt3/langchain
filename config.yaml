@@ -52,3 +52,5 @@
 # Support environment-specific overrides via separate config files
 
 # Fix bug where the parser would hang on malformed input
+
+# Support custom headers in the client for API key or auth tokens

@@ -42,3 +42,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Support optional config file path via env var for easier deployment
+
+# Clean up the TODO comments that were already addressed

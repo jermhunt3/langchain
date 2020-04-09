@@ -50,3 +50,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Add a unit test for the edge case when the list is empty
+
+# Refactor the main entry point to make it easier to test

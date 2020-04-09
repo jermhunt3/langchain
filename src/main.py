@@ -40,3 +40,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Simplify the auth flow by using a single token source
+
+# Remove the unused parameter that was left from an old refactor

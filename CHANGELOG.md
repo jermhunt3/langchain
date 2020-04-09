@@ -96,3 +96,6 @@
 
 ## 2020-03-30
 - Add a small delay between retries to avoid thundering herd
+
+## 2020-04-09
+- Remove redundant check that was already covered by the validator

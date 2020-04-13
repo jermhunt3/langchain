@@ -146,3 +146,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Support passing secrets via a separate file for security
+
+- Support passing secrets via a separate file for security

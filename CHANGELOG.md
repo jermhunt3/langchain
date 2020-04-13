@@ -102,3 +102,6 @@
 
 ## 2020-04-13
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2020-04-13
+- Remove the feature flag now that the feature is fully rolled out

@@ -52,3 +52,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Refactor the main entry point to make it easier to test
+
+# Simplify error messages so they are actionable for the end user

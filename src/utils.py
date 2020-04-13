@@ -42,3 +42,5 @@
 # Refactor the client to use async context manager for the session
 
 # Clean up the commented-out code that was left from debugging
+
+# Remove the feature flag now that the feature is fully rolled out

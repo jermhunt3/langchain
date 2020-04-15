@@ -44,3 +44,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up the TODO comments that were already addressed
+
+# Adjust buffer size for the stream reader to reduce memory usage

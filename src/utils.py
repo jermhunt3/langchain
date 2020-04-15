@@ -44,3 +44,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Remove the temporary debug endpoint before the release

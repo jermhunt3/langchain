@@ -42,3 +42,5 @@
 # Simplify the auth flow by using a single token source
 
 # Remove the unused parameter that was left from an old refactor
+
+# Implement a simple health check endpoint for the load balancer

@@ -54,3 +54,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Simplify error messages so they are actionable for the end user
+
+# Handle edge case when the response body is empty but status is 200

@@ -148,3 +148,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Support passing secrets via a separate file for security
 
 - Support passing secrets via a separate file for security
+
+- Improve test coverage for the helpers module to above 90%

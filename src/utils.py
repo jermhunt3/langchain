@@ -48,3 +48,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Handle edge case when the response body is empty but status is 200
+
+# Update the contributing guide with the new review process

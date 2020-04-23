@@ -114,3 +114,6 @@
 
 ## 2020-04-23
 - Correct the logic that determined whether to use cache or not
+
+## 2020-04-23
+- Remove the unused parameter that was left from an old refactor

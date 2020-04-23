@@ -58,3 +58,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Improve error message when the required env var is not set
+
+# Simplify the config merge logic so overrides are predictable

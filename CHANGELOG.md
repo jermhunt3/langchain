@@ -111,3 +111,6 @@
 
 ## 2020-04-17
 - Clean up the test fixtures and move shared data to a single file
+
+## 2020-04-23
+- Correct the logic that determined whether to use cache or not

@@ -50,3 +50,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Update the contributing guide with the new review process
+
+# Update the license file and add the new third-party notices

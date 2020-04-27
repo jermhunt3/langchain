@@ -50,3 +50,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Fix the test that was flaky due to reliance on system time
+
+# Handle missing optional field in the response without raising

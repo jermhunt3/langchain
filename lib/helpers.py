@@ -62,3 +62,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Improve the setup script to check for required tools before running
+
+# Update the deployment docs with the new environment variables

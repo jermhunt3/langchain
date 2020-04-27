@@ -123,3 +123,6 @@
 
 ## 2020-04-27
 - Clean up the test fixtures and move shared data to a single file
+
+## 2020-04-27
+- Correct the default so it matches what the documentation says

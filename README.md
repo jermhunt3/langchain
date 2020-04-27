@@ -154,3 +154,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Adjust default timeout value to prevent premature connection drops
 
 - Remove hardcoded credentials and move to env-based configuration
+
+- Correct the default value for the feature flag in production

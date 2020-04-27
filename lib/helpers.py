@@ -60,3 +60,5 @@
 # Improve error message when the required env var is not set
 
 # Simplify the config merge logic so overrides are predictable
+
+# Improve the setup script to check for required tools before running

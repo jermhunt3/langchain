@@ -62,3 +62,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Add validation for the config schema before applying settings
+
+# Fix the ordering of middleware so auth runs before the handler

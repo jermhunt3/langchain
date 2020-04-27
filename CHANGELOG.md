@@ -117,3 +117,6 @@
 
 ## 2020-04-23
 - Remove the unused parameter that was left from an old refactor
+
+## 2020-04-27
+- Correct the default path used when no config file is specified

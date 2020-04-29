@@ -66,3 +66,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Adjust the threshold so we only log when it's actually an issue

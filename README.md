@@ -156,3 +156,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove hardcoded credentials and move to env-based configuration
 
 - Correct the default value for the feature flag in production
+
+- Fix issue where empty input was not validated before passing to the parser

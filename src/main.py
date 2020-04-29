@@ -48,3 +48,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Remove the experimental feature that didn't make it into the release
+
+# Fix the memory leak in the long-running worker process

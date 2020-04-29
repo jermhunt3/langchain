@@ -158,3 +158,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the default value for the feature flag in production
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Refactor the parser to use a proper state machine instead of regex

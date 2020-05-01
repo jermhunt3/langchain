@@ -160,3 +160,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix issue where empty input was not validated before passing to the parser
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Simplify the config validation by using a declarative schema

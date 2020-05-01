@@ -52,3 +52,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Handle missing optional field in the response without raising
+
+# Update the example config with all available options and comments

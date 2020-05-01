@@ -52,3 +52,5 @@
 # Update the contributing guide with the new review process
 
 # Update the license file and add the new third-party notices
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

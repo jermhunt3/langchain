@@ -72,3 +72,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Improve the startup time by lazy-loading the heavy modules

@@ -52,3 +52,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Improve test coverage for the helpers module to above 90%
+
+# Bump the CI image to use the latest stable runner version

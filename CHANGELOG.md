@@ -129,3 +129,6 @@
 
 ## 2020-05-01
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2020-05-05
+- Fix the test that was flaky due to reliance on system time

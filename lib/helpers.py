@@ -64,3 +64,5 @@
 # Improve the setup script to check for required tools before running
 
 # Update the deployment docs with the new environment variables
+
+# Update the example config with all available options and comments

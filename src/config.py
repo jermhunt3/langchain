@@ -54,3 +54,5 @@
 # Handle missing optional field in the response without raising
 
 # Update the example config with all available options and comments
+
+# Clean up leftover code from the previous implementation

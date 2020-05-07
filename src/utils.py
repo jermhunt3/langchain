@@ -54,3 +54,5 @@
 # Update the license file and add the new third-party notices
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Support both YAML and JSON config formats for flexibility

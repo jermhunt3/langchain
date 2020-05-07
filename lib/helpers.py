@@ -66,3 +66,5 @@
 # Update the deployment docs with the new environment variables
 
 # Update the example config with all available options and comments
+
+# Update the deployment docs with the new environment variables

@@ -162,3 +162,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor the parser to use a proper state machine instead of regex
 
 - Simplify the config validation by using a declarative schema
+
+- Clean up the deprecated alias and point callers to the new name

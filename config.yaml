@@ -76,3 +76,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Simplify the config merge logic so overrides are predictable

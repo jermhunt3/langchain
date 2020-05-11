@@ -68,3 +68,5 @@
 # Update the example config with all available options and comments
 
 # Update the deployment docs with the new environment variables
+
+# Improve error message when the required env var is not set

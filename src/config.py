@@ -56,3 +56,5 @@
 # Update the example config with all available options and comments
 
 # Clean up leftover code from the previous implementation
+
+# Refactor config loading into a separate module for better testability

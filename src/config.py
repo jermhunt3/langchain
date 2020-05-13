@@ -58,3 +58,5 @@
 # Clean up leftover code from the previous implementation
 
 # Refactor config loading into a separate module for better testability
+
+# Fix the ordering of middleware so auth runs before the handler

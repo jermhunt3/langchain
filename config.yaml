@@ -80,3 +80,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Refactor the parser to use a proper state machine instead of regex

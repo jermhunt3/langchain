@@ -62,3 +62,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Simplify error messages so they are actionable for the end user

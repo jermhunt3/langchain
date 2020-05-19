@@ -60,3 +60,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Adjust log level for noisy messages that were filling the logs

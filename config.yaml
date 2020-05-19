@@ -84,3 +84,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Bump the library version and pin the dependency in requirements
+
+# Improve the CLI help text so it's clear how to use each option

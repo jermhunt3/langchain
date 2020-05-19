@@ -135,3 +135,6 @@
 
 ## 2020-05-07
 - Add integration tests for the new export endpoint
+
+## 2020-05-19
+- Bump the library version and pin the dependency in requirements

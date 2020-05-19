@@ -66,3 +66,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Support passing secrets via a separate file for security
+
+# Handle timeout gracefully and return a clear error to the caller

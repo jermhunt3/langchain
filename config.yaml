@@ -86,3 +86,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Correct the default value for the feature flag in production

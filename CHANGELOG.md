@@ -138,3 +138,6 @@
 
 ## 2020-05-19
 - Bump the library version and pin the dependency in requirements
+
+## 2020-05-21
+- Bump minimum Python version to 3.10 and update type hints accordingly

@@ -74,3 +74,5 @@
 # Improve error message when the required env var is not set
 
 # Simplify error messages so they are actionable for the end user
+
+# Remove redundant check that was already covered by the validator

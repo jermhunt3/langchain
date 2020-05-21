@@ -141,3 +141,6 @@
 
 ## 2020-05-21
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2020-05-21
+- Improve performance by caching the result of the expensive lookup

@@ -64,3 +64,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Fix bug where the parser would hang on malformed input
+
+# Refactor the main entry point to make it easier to test

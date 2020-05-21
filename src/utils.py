@@ -70,3 +70,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Adjust the threshold so we only log when it's actually an issue

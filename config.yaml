@@ -96,3 +96,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Support passing options through the config file as well as CLI

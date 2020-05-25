@@ -76,3 +76,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Adjust default timeout value to prevent premature connection drops

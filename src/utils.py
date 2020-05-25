@@ -72,3 +72,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Implement a simple metrics endpoint for Prometheus scraping

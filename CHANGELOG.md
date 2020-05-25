@@ -144,3 +144,6 @@
 
 ## 2020-05-21
 - Improve performance by caching the result of the expensive lookup
+
+## 2020-05-25
+- Implement request ID propagation for better tracing across services

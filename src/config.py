@@ -66,3 +66,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Refactor the main entry point to make it easier to test
+
+# Bump the version and tag the release in the repo

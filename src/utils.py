@@ -74,3 +74,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Fix the ordering of middleware so auth runs before the handler

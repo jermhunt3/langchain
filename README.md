@@ -172,3 +172,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement proper backoff with jitter for the retry logic
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Refactor the helper to accept an optional callback for progress

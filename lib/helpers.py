@@ -86,3 +86,5 @@
 # Support passing options through the config file as well as CLI
 
 # Refactor the main entry point to make it easier to test
+
+# Implement request ID propagation for better tracing across services

@@ -82,3 +82,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Support passing options through the config file as well as CLI

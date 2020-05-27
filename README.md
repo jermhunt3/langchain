@@ -174,3 +174,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the test fixtures and move shared data to a single file
 
 - Refactor the helper to accept an optional callback for progress
+
+- Implement fallback to default value when config key is missing

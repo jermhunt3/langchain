@@ -80,3 +80,5 @@
 # Implement fallback to default value when config key is missing
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Adjust the queue size to prevent drops under burst traffic

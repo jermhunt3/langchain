@@ -78,3 +78,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Improve the error recovery when the database connection is lost

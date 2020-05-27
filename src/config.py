@@ -70,3 +70,5 @@
 # Bump the version and tag the release in the repo
 
 # Fix bug where the parser would hang on malformed input
+
+# Fix bug where the parser would hang on malformed input

@@ -84,3 +84,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Support passing options through the config file as well as CLI
+
+# Refactor the main entry point to make it easier to test

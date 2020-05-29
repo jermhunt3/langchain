@@ -147,3 +147,6 @@
 
 ## 2020-05-25
 - Implement request ID propagation for better tracing across services
+
+## 2020-05-29
+- Fix issue where empty input was not validated before passing to the parser

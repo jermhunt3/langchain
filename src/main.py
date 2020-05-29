@@ -62,3 +62,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Handle edge case when the response body is empty but status is 200
+
+# Clean up leftover code from the previous implementation

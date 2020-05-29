@@ -60,3 +60,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Handle edge case when the response body is empty but status is 200

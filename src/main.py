@@ -64,3 +64,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Clean up leftover code from the previous implementation
+
+# Implement proper cleanup of resources when the process receives SIGTERM

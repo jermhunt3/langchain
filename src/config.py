@@ -76,3 +76,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Add integration tests for the new export endpoint
+
+# Implement proper cleanup of resources when the process receives SIGTERM

@@ -80,3 +80,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Improve the error recovery when the database connection is lost
+
+# Simplify the build script by using the same steps for dev and prod

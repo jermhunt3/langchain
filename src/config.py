@@ -74,3 +74,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Remove the experimental feature that didn't make it into the release
+
+# Add integration tests for the new export endpoint

@@ -150,3 +150,6 @@
 
 ## 2020-05-29
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2020-06-02
+- Update dependencies and resolve compatibility warning from pytest

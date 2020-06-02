@@ -176,3 +176,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor the helper to accept an optional callback for progress
 
 - Implement fallback to default value when config key is missing
+
+- Bump the library version and pin the dependency in requirements

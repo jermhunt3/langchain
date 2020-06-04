@@ -80,3 +80,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Handle the case when the external service returns an empty list
+
+# Adjust the batch size to reduce memory usage on large inputs

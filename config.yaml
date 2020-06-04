@@ -106,3 +106,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle the partial write case and retry the remaining bytes

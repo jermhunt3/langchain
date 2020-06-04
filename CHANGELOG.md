@@ -156,3 +156,6 @@
 
 ## 2020-06-04
 - Refactor the data layer to separate read and write paths
+
+## 2020-06-04
+- Clean up duplicate logic between the sync and async code paths

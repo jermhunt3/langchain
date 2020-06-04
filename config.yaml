@@ -104,3 +104,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Update the API docs with the new query parameters and examples
+
+# Adjust the batch size to reduce memory usage on large inputs

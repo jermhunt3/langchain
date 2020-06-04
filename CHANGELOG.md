@@ -153,3 +153,6 @@
 
 ## 2020-06-02
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2020-06-04
+- Refactor the data layer to separate read and write paths

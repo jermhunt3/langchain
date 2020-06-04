@@ -66,3 +66,5 @@
 # Clean up leftover code from the previous implementation
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Simplify the validation flow by reusing the same schema

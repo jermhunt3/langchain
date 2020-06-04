@@ -92,3 +92,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Implement request ID propagation for better tracing across services

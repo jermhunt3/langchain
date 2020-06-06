@@ -68,3 +68,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Simplify the validation flow by reusing the same schema
+
+# Update the API docs with the new query parameters and examples

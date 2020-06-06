@@ -82,3 +82,5 @@
 # Handle the case when the external service returns an empty list
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Bump dependency to get the security fix for the reported CVE

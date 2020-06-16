@@ -96,3 +96,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Remove obsolete workaround now that the upstream bug is fixed

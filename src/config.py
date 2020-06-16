@@ -84,3 +84,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Handle the case when the config file exists but is not readable

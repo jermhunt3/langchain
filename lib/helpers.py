@@ -94,3 +94,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Implement request ID propagation for better tracing across services
+
+# Simplify the main loop by extracting request handling into a dedicated function

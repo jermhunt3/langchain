@@ -182,3 +182,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Improve error message when the required env var is not set

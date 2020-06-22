@@ -98,3 +98,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Simplify error messages so they are actionable for the end user

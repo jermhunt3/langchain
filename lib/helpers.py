@@ -100,3 +100,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Simplify error messages so they are actionable for the end user
+
+# Refactor the parser to use a proper state machine instead of regex

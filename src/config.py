@@ -86,3 +86,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Handle the case when the config file exists but is not readable
+
+# Implement proper cleanup of resources when the process receives SIGTERM

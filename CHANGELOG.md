@@ -159,3 +159,6 @@
 
 ## 2020-06-04
 - Clean up duplicate logic between the sync and async code paths
+
+## 2020-06-26
+- Handle connection reset by the peer without crashing the worker

@@ -88,3 +88,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Correct the default so it matches what the documentation says

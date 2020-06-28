@@ -110,3 +110,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Clean up the commented-out code that was left from debugging
+
+# Refactor the client to use async context manager for the session

@@ -162,3 +162,6 @@
 
 ## 2020-06-26
 - Handle connection reset by the peer without crashing the worker
+
+## 2020-06-28
+- Improve test coverage for the helpers module to above 90%

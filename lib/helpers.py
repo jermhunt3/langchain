@@ -102,3 +102,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Simplify the dependency injection so it's easier to mock in tests

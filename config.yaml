@@ -112,3 +112,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Refactor the client to use async context manager for the session
+
+# Remove hardcoded credentials and move to env-based configuration

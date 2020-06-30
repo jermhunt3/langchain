@@ -165,3 +165,6 @@
 
 ## 2020-06-28
 - Improve test coverage for the helpers module to above 90%
+
+## 2020-06-30
+- Clean up the formatting and run the linter on the changed files

@@ -104,3 +104,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Fix the test that was flaky due to reliance on system time

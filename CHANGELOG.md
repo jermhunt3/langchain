@@ -168,3 +168,6 @@
 
 ## 2020-06-30
 - Clean up the formatting and run the linter on the changed files
+
+## 2020-06-30
+- Correct the default path used when no config file is specified

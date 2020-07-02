@@ -90,3 +90,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Correct the default so it matches what the documentation says
+
+# Handle edge case when the response body is empty but status is 200

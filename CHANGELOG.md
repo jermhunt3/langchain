@@ -171,3 +171,6 @@
 
 ## 2020-06-30
 - Correct the default path used when no config file is specified
+
+## 2020-07-02
+- Simplify the config merge logic so overrides are predictable

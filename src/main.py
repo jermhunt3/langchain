@@ -74,3 +74,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Adjust timeout and retry settings based on production observations
+
+# Simplify the build script by using the same steps for dev and prod

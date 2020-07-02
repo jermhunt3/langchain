@@ -106,3 +106,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Fix the test that was flaky due to reliance on system time
+
+# Bump the library version and pin the dependency in requirements

@@ -70,3 +70,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Update the API docs with the new query parameters and examples
+
+# Adjust the batch size to reduce memory usage on large inputs

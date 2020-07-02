@@ -84,3 +84,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Simplify the auth flow by using a single token source
+
+# Clean up the commented-out code that was left from debugging

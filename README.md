@@ -190,3 +190,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Improve logging so we can trace requests through the pipeline in production
+
+- Clean up duplicate logic between the sync and async code paths

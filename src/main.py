@@ -76,3 +76,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Correct the logic that determined whether to use cache or not

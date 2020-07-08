@@ -177,3 +177,6 @@
 
 ## 2020-07-08
 - Simplify error messages so they are actionable for the end user
+
+## 2020-07-08
+- Simplify the main loop by extracting request handling into a dedicated function

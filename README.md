@@ -194,3 +194,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up duplicate logic between the sync and async code paths
 
 - Add integration tests for the new export endpoint
+
+- Fix incorrect type hint that was causing mypy to fail in CI

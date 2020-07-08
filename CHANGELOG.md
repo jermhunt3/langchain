@@ -174,3 +174,6 @@
 
 ## 2020-07-02
 - Simplify the config merge logic so overrides are predictable
+
+## 2020-07-08
+- Simplify error messages so they are actionable for the end user

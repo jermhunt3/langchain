@@ -88,3 +88,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Update the example config with all available options and comments
+
+# Improve the default config so it works out of the box for dev

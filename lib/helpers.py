@@ -110,3 +110,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Support loading config from multiple files with later overriding earlier
+
+# Implement proper cleanup of resources when the process receives SIGTERM

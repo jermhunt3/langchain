@@ -180,3 +180,6 @@
 
 ## 2020-07-08
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2020-07-10
+- Clean up the commented-out code that was left from debugging

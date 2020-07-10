@@ -114,3 +114,5 @@
 # Refactor the client to use async context manager for the session
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Correct the comparison that was using the wrong operator

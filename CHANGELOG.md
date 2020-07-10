@@ -183,3 +183,6 @@
 
 ## 2020-07-10
 - Clean up the commented-out code that was left from debugging
+
+## 2020-07-10
+- Improve the setup script to check for required tools before running

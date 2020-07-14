@@ -186,3 +186,6 @@
 
 ## 2020-07-10
 - Improve the setup script to check for required tools before running
+
+## 2020-07-14
+- Clean up debug print statements before the release

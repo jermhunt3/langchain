@@ -92,3 +92,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Remove the feature flag now that the feature is fully rolled out

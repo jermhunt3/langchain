@@ -100,3 +100,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Correct the comparison that was using the wrong operator
+
+# Update the contributing guide with the new review process

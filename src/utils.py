@@ -90,3 +90,5 @@
 # Update the example config with all available options and comments
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify the dependency injection so it's easier to mock in tests

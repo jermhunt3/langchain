@@ -189,3 +189,6 @@
 
 ## 2020-07-14
 - Clean up debug print statements before the release
+
+## 2020-07-14
+- Correct the default value for the feature flag in production

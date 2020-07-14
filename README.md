@@ -198,3 +198,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Simplify the auth flow by using a single token source
+
+- Adjust log level for noisy messages that were filling the logs

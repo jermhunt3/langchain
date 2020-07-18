@@ -192,3 +192,6 @@
 
 ## 2020-07-14
 - Correct the default value for the feature flag in production
+
+## 2020-07-18
+- Improve the default config so it works out of the box for dev

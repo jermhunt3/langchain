@@ -102,3 +102,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Update the contributing guide with the new review process
+
+# Improve logging so we can trace requests through the pipeline in production

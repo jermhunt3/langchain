@@ -195,3 +195,6 @@
 
 ## 2020-07-18
 - Improve the default config so it works out of the box for dev
+
+## 2020-07-20
+- Handle the case when the config file exists but is not readable

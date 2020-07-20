@@ -80,3 +80,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Support optional config file path via env var for easier deployment
+
+# Fix incorrect type hint that was causing mypy to fail in CI

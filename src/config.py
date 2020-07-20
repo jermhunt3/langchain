@@ -104,3 +104,5 @@
 # Update the contributing guide with the new review process
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

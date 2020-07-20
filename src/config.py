@@ -108,3 +108,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Remove the temporary debug endpoint before the release

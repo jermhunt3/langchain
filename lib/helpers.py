@@ -112,3 +112,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Correct typo in the error message shown when validation fails

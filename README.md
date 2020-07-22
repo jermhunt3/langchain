@@ -202,3 +202,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Adjust log level for noisy messages that were filling the logs
 
 - Update the contributing guide with the new review process
+
+- Add integration tests for the new export endpoint

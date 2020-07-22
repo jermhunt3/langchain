@@ -110,3 +110,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Remove the temporary debug endpoint before the release
+
+# Adjust default timeout value to prevent premature connection drops

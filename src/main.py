@@ -82,3 +82,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the auth flow by using a single token source

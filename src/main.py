@@ -84,3 +84,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Simplify the auth flow by using a single token source
+
+# Remove redundant check that was already covered by the validator

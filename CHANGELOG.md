@@ -198,3 +198,6 @@
 
 ## 2020-07-20
 - Handle the case when the config file exists but is not readable
+
+## 2020-07-28
+- Fix the test that was flaky due to reliance on system time

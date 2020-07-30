@@ -114,3 +114,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Clean up unused imports and fix formatting to match the project style guide

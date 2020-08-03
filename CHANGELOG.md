@@ -201,3 +201,6 @@
 
 ## 2020-07-28
 - Fix the test that was flaky due to reliance on system time
+
+## 2020-08-03
+- Correct the default path used when no config file is specified

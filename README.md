@@ -208,3 +208,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove the temporary debug endpoint before the release
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Handle timeout gracefully and return a clear error to the caller

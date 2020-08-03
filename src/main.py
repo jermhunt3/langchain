@@ -90,3 +90,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Adjust the default concurrency limit based on load test results
+
+# Support passing secrets via a separate file for security

@@ -210,3 +210,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix issue where empty input was not validated before passing to the parser
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Update the example config with all available options and comments

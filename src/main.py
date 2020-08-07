@@ -94,3 +94,5 @@
 # Support passing secrets via a separate file for security
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Add a comment explaining why we disable the linter on this line

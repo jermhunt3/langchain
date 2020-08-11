@@ -212,3 +212,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Handle timeout gracefully and return a clear error to the caller
 
 - Update the example config with all available options and comments
+
+- Handle the case when the config file exists but is not readable

@@ -207,3 +207,6 @@
 
 ## 2020-08-11
 - Update documentation to reflect the new API and usage examples
+
+## 2020-08-11
+- Clean up leftover code from the previous implementation

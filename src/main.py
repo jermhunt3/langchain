@@ -96,3 +96,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Add a comment explaining why we disable the linter on this line
+
+# Fix the ordering of middleware so auth runs before the handler

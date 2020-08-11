@@ -130,3 +130,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Remove redundant check that was already covered by the validator
+
+# Handle the duplicate key case by merging the values instead of failing

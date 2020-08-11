@@ -118,3 +118,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Implement proper backoff with jitter for the retry logic

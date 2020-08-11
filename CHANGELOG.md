@@ -204,3 +204,6 @@
 
 ## 2020-08-03
 - Correct the default path used when no config file is specified
+
+## 2020-08-11
+- Update documentation to reflect the new API and usage examples

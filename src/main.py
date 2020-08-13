@@ -98,3 +98,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Update the changelog with the fixes included in this release

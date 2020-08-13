@@ -216,3 +216,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Handle the case when the config file exists but is not readable
 
 - Remove redundant check that was already covered by the validator
+
+- Bump the library version and pin the dependency in requirements

@@ -132,3 +132,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Adjust the queue size to prevent drops under burst traffic

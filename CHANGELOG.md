@@ -210,3 +210,6 @@
 
 ## 2020-08-11
 - Clean up leftover code from the previous implementation
+
+## 2020-08-13
+- Fix issue where empty input was not validated before passing to the parser

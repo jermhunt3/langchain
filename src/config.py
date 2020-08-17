@@ -126,3 +126,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Handle the case when the external service returns an empty list
+
+# Refactor the client to use async context manager for the session

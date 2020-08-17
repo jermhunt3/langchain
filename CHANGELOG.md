@@ -219,3 +219,6 @@
 
 ## 2020-08-17
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2020-08-17
+- Update the deployment docs with the new environment variables

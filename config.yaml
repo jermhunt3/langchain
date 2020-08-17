@@ -136,3 +136,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Update the deployment docs with the new environment variables
+
+# Clean up leftover code from the previous implementation

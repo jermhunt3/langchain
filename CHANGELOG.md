@@ -213,3 +213,6 @@
 
 ## 2020-08-13
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2020-08-17
+- Adjust the pool size to match the actual concurrency we need

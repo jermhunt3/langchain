@@ -216,3 +216,6 @@
 
 ## 2020-08-17
 - Adjust the pool size to match the actual concurrency we need
+
+## 2020-08-17
+- Remove hardcoded credentials and move to env-based configuration

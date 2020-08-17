@@ -124,3 +124,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Handle the case when the external service returns an empty list

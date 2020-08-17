@@ -100,3 +100,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Update the changelog with the fixes included in this release
+
+# Adjust the batch size to reduce memory usage on large inputs

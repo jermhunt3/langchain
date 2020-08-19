@@ -102,3 +102,5 @@
 # Update the changelog with the fixes included in this release
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Adjust log level for noisy messages that were filling the logs

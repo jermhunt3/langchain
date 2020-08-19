@@ -120,3 +120,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Implement proper backoff with jitter for the retry logic
+
+# Handle the duplicate key case by merging the values instead of failing

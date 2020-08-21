@@ -104,3 +104,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Simplify error messages so they are actionable for the end user

@@ -222,3 +222,6 @@
 
 ## 2020-08-17
 - Update the deployment docs with the new environment variables
+
+## 2020-08-21
+- Correct the timestamp format to use ISO 8601 for consistency

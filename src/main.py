@@ -106,3 +106,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Add validation for the config schema before applying settings
+
+# Handle the partial write case and retry the remaining bytes

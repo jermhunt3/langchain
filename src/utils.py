@@ -102,3 +102,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Clean up duplicate logic between the sync and async code paths

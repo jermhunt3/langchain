@@ -138,3 +138,5 @@
 # Update the deployment docs with the new environment variables
 
 # Clean up leftover code from the previous implementation
+
+# Implement a small in-memory cache for the config to avoid re-reading

@@ -104,3 +104,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Add validation for the config schema before applying settings

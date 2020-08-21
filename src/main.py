@@ -108,3 +108,5 @@
 # Add validation for the config schema before applying settings
 
 # Handle the partial write case and retry the remaining bytes
+
+# Correct the default so it matches what the documentation says

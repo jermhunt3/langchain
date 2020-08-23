@@ -122,3 +122,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Improve the setup script to check for required tools before running

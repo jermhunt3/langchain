@@ -128,3 +128,5 @@
 # Handle the case when the external service returns an empty list
 
 # Refactor the client to use async context manager for the session
+
+# Simplify the main loop by extracting request handling into a dedicated function

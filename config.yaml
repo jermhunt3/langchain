@@ -142,3 +142,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Update README with installation steps and environment variable documentation
+
+# Support passing options through the config file as well as CLI

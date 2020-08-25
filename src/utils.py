@@ -108,3 +108,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Bump the CI image to use the latest stable runner version

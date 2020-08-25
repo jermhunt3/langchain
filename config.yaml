@@ -140,3 +140,5 @@
 # Clean up leftover code from the previous implementation
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Update README with installation steps and environment variable documentation

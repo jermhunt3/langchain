@@ -132,3 +132,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Correct the docstring to match the actual behavior of the function
+
+# Fix the memory leak in the long-running worker process

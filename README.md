@@ -218,3 +218,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove redundant check that was already covered by the validator
 
 - Bump the library version and pin the dependency in requirements
+
+- Adjust the pool size to match the actual concurrency we need

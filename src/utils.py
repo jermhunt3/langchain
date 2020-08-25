@@ -106,3 +106,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Simplify error messages so they are actionable for the end user
+
+# Clean up the deprecated alias and point callers to the new name

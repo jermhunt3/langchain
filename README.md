@@ -222,3 +222,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Adjust the pool size to match the actual concurrency we need
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Bump the version and tag the release in the repo

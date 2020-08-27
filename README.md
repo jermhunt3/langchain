@@ -224,3 +224,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the test fixtures and move shared data to a single file
 
 - Bump the version and tag the release in the repo
+
+- Update dependencies and resolve compatibility warning from pytest

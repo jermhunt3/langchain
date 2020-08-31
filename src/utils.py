@@ -112,3 +112,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Refactor utils to use a single source of truth for default values
+
+# Simplify the auth flow by using a single token source

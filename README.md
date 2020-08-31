@@ -228,3 +228,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update dependencies and resolve compatibility warning from pytest
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Simplify the config validation by using a declarative schema

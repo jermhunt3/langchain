@@ -225,3 +225,6 @@
 
 ## 2020-08-21
 - Correct the timestamp format to use ISO 8601 for consistency
+
+## 2020-09-02
+- Handle timeout gracefully and return a clear error to the caller

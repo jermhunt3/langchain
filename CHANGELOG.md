@@ -228,3 +228,6 @@
 
 ## 2020-09-02
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2020-09-02
+- Clean up the test fixtures and move shared data to a single file

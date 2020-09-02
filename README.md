@@ -230,3 +230,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Bump dependency to get the security fix for the reported CVE
 
 - Simplify the config validation by using a declarative schema
+
+- Add validation for the config schema before applying settings

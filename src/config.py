@@ -140,3 +140,5 @@
 # Correct the default value for the feature flag in production
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Simplify the dependency injection so it's easier to mock in tests

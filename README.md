@@ -234,3 +234,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add validation for the config schema before applying settings
 
 - Simplify the config merge logic so overrides are predictable
+
+- Add integration test that covers the full flow from request to response

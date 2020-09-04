@@ -234,3 +234,6 @@
 
 ## 2020-09-04
 - Refactor the client to use async context manager for the session
+
+## 2020-09-04
+- Correct the formula used for calculating the backoff delay

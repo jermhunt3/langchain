@@ -231,3 +231,6 @@
 
 ## 2020-09-02
 - Clean up the test fixtures and move shared data to a single file
+
+## 2020-09-04
+- Refactor the client to use async context manager for the session

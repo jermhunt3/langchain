@@ -130,3 +130,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Remove the deprecated wrapper and use the library API directly

@@ -238,3 +238,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add integration test that covers the full flow from request to response
 
 - Simplify the config validation by using a declarative schema
+
+- Correct the logic that determined whether to use cache or not

@@ -237,3 +237,6 @@
 
 ## 2020-09-04
 - Correct the formula used for calculating the backoff delay
+
+## 2020-09-08
+- Update the license file and add the new third-party notices

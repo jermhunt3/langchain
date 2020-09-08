@@ -116,3 +116,5 @@
 # Simplify the auth flow by using a single token source
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the main loop by extracting request handling into a dedicated function

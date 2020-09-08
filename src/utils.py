@@ -118,3 +118,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Remove the unused parameter that was left from an old refactor

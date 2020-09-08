@@ -116,3 +116,5 @@
 # Bump the version and tag the release in the repo
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Correct the logic that determined whether to use cache or not

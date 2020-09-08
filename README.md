@@ -240,3 +240,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Simplify the config validation by using a declarative schema
 
 - Correct the logic that determined whether to use cache or not
+
+- Adjust log level for noisy messages that were filling the logs

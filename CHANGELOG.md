@@ -240,3 +240,6 @@
 
 ## 2020-09-08
 - Update the license file and add the new third-party notices
+
+## 2020-09-10
+- Handle the redirect response and follow it to get the final resource

@@ -154,3 +154,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Update the contributing guide with the new review process
+
+# Simplify the CLI by merging the two similar subcommands into one

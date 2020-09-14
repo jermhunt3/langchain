@@ -136,3 +136,5 @@
 # Support passing secrets via a separate file for security
 
 # Support environment-specific overrides via separate config files
+
+# Remove hardcoded credentials and move to env-based configuration

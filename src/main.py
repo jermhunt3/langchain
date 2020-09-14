@@ -118,3 +118,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Correct the logic that determined whether to use cache or not
+
+# Support both YAML and JSON config formats for flexibility

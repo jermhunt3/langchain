@@ -242,3 +242,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the logic that determined whether to use cache or not
 
 - Adjust log level for noisy messages that were filling the logs
+
+- Bump the library version and pin the dependency in requirements

@@ -120,3 +120,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Remove the unused parameter that was left from an old refactor
+
+# Support config reload without restart via SIGHUP or file watch

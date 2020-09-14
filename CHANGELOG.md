@@ -243,3 +243,6 @@
 
 ## 2020-09-10
 - Handle the redirect response and follow it to get the final resource
+
+## 2020-09-14
+- Correct the default value for the feature flag in production

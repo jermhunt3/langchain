@@ -246,3 +246,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Bump the library version and pin the dependency in requirements
 
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+- Update the license file and add the new third-party notices

@@ -250,3 +250,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update the license file and add the new third-party notices
 
 - Clean up leftover code from the previous implementation
+
+- Fix bug where the parser would hang on malformed input

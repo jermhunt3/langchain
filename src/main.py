@@ -120,3 +120,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Support both YAML and JSON config formats for flexibility
+
+# Add a smoke test that runs in CI to catch obvious regressions

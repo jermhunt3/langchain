@@ -122,3 +122,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Clean up leftover code from the previous implementation

@@ -140,3 +140,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Correct the logic that determined whether to use cache or not
+
+# Improve the startup time by lazy-loading the heavy modules

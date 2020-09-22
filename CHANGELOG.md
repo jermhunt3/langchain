@@ -246,3 +246,6 @@
 
 ## 2020-09-14
 - Correct the default value for the feature flag in production
+
+## 2020-09-22
+- Implement request ID propagation for better tracing across services

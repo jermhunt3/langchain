@@ -142,3 +142,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Simplify the CLI by merging the two similar subcommands into one

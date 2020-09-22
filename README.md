@@ -252,3 +252,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up leftover code from the previous implementation
 
 - Fix bug where the parser would hang on malformed input
+
+- Implement proper cleanup of resources when the process receives SIGTERM

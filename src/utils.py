@@ -122,3 +122,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Clean up the formatting and run the linter on the changed files

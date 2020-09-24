@@ -249,3 +249,6 @@
 
 ## 2020-09-22
 - Implement request ID propagation for better tracing across services
+
+## 2020-09-24
+- Update the changelog with the fixes included in this release

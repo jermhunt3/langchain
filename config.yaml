@@ -158,3 +158,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Support custom headers in the client for API key or auth tokens

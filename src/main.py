@@ -124,3 +124,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Clean up leftover code from the previous implementation
+
+# Remove the feature flag now that the feature is fully rolled out

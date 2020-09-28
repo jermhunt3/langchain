@@ -126,3 +126,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Add a unit test for the edge case when the list is empty

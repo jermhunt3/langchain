@@ -128,3 +128,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Add a unit test for the edge case when the list is empty
+
+# Improve error message when the required env var is not set

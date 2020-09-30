@@ -152,3 +152,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Refactor utils to use a single source of truth for default values
+
+# Update the contributing guide with the new review process

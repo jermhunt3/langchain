@@ -130,3 +130,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Update documentation to reflect the new API and usage examples

@@ -156,3 +156,5 @@
 # Update the contributing guide with the new review process
 
 # Support loading config from multiple files with later overriding earlier
+
+# Handle connection reset by the peer without crashing the worker

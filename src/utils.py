@@ -134,3 +134,5 @@
 # Refactor the client to use async context manager for the session
 
 # Add integration test that covers the full flow from request to response
+
+# Improve logging so we can trace requests through the pipeline in production

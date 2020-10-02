@@ -128,3 +128,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement a simple metrics endpoint for Prometheus scraping

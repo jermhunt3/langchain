@@ -132,3 +132,5 @@
 # Improve error message when the required env var is not set
 
 # Refactor the client to use async context manager for the session
+
+# Add integration test that covers the full flow from request to response

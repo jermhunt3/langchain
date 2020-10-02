@@ -130,3 +130,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Improve error message when the required env var is not set
+
+# Refactor the client to use async context manager for the session

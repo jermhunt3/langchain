@@ -154,3 +154,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Update the contributing guide with the new review process
+
+# Support loading config from multiple files with later overriding earlier

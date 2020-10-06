@@ -134,3 +134,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Clean up the commented-out code that was left from debugging
+
+# Add a smoke test that runs in CI to catch obvious regressions

@@ -252,3 +252,6 @@
 
 ## 2020-09-24
 - Update the changelog with the fixes included in this release
+
+## 2020-10-06
+- Add a smoke test that runs in CI to catch obvious regressions

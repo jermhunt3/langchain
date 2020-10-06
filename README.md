@@ -256,3 +256,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Clean up the commented-out code that was left from debugging

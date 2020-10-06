@@ -132,3 +132,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Update documentation to reflect the new API and usage examples
+
+# Clean up the commented-out code that was left from debugging

@@ -158,3 +158,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Handle connection reset by the peer without crashing the worker
+
+# Fix race condition in the cache that could return stale data under load

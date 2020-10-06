@@ -146,3 +146,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Improve the default config so it works out of the box for dev
+
+# Correct the formula used for calculating the backoff delay

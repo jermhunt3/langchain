@@ -148,3 +148,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Correct the formula used for calculating the backoff delay
+
+# Add validation for the config schema before applying settings

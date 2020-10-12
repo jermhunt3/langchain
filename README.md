@@ -260,3 +260,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the commented-out code that was left from debugging
 
 - Improve the error recovery when the database connection is lost
+
+- Clean up the commented-out code that was left from debugging

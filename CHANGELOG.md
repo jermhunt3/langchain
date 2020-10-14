@@ -255,3 +255,6 @@
 
 ## 2020-10-06
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2020-10-14
+- Adjust default timeout value to prevent premature connection drops

@@ -264,3 +264,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the commented-out code that was left from debugging
 
 - Simplify the config validation by using a declarative schema
+
+- Improve the startup time by lazy-loading the heavy modules

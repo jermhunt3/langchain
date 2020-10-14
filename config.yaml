@@ -166,3 +166,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Correct typo in the error message shown when validation fails
+
+# Fix bug where the parser would hang on malformed input

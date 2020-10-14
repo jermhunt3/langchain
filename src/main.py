@@ -136,3 +136,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Bump the version and tag the release in the repo

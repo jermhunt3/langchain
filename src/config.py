@@ -166,3 +166,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Support environment-specific overrides via separate config files
+
+# Add integration tests for the new export endpoint

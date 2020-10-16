@@ -268,3 +268,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve the startup time by lazy-loading the heavy modules
 
 - Update the changelog with the fixes included in this release
+
+- Support passing secrets via a separate file for security

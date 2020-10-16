@@ -138,3 +138,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump the version and tag the release in the repo
+
+# Adjust buffer size for the stream reader to reduce memory usage

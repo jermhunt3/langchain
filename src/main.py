@@ -140,3 +140,5 @@
 # Bump the version and tag the release in the repo
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Correct the default path used when no config file is specified

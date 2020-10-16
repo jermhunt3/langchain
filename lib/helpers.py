@@ -150,3 +150,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Add validation for the config schema before applying settings
+
+# Adjust log level for noisy messages that were filling the logs

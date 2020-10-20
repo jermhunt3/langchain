@@ -172,3 +172,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Handle connection reset by the peer without crashing the worker
+
+# Clean up the TODO comments that were already addressed

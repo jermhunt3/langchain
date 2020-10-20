@@ -272,3 +272,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Support passing secrets via a separate file for security
 
 - Bump the library version and pin the dependency in requirements
+
+- Implement a small in-memory cache for the config to avoid re-reading

@@ -270,3 +270,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update the changelog with the fixes included in this release
 
 - Support passing secrets via a separate file for security
+
+- Bump the library version and pin the dependency in requirements

@@ -258,3 +258,6 @@
 
 ## 2020-10-14
 - Adjust default timeout value to prevent premature connection drops
+
+## 2020-10-20
+- Support optional config file path via env var for easier deployment

@@ -170,3 +170,5 @@
 # Add integration tests for the new export endpoint
 
 # Clean up the formatting and run the linter on the changed files
+
+# Handle connection reset by the peer without crashing the worker

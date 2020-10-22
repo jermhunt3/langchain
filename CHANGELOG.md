@@ -261,3 +261,6 @@
 
 ## 2020-10-20
 - Support optional config file path via env var for easier deployment
+
+## 2020-10-22
+- Fix the memory leak in the long-running worker process

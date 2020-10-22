@@ -174,3 +174,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Clean up the TODO comments that were already addressed
+
+# Fix the encoding issue when reading config files with non-ASCII

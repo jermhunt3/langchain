@@ -170,3 +170,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Adjust the default concurrency limit based on load test results

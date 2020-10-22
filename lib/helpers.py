@@ -152,3 +152,5 @@
 # Add validation for the config schema before applying settings
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Improve performance by caching the result of the expensive lookup

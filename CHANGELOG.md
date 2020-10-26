@@ -264,3 +264,6 @@
 
 ## 2020-10-22
 - Fix the memory leak in the long-running worker process
+
+## 2020-10-26
+- Correct the default so it matches what the documentation says

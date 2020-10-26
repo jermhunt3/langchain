@@ -156,3 +156,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Adjust buffer size for the stream reader to reduce memory usage

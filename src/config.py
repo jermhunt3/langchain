@@ -176,3 +176,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Simplify the dependency injection so it's easier to mock in tests

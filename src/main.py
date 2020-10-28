@@ -148,3 +148,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Simplify the dependency injection so it's easier to mock in tests

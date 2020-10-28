@@ -178,3 +178,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Correct the default so it matches what the documentation says

@@ -174,3 +174,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Improve logging so we can trace requests through the pipeline in production

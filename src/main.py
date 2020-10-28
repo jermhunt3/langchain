@@ -146,3 +146,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Refactor the helper to accept an optional callback for progress
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

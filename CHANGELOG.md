@@ -270,3 +270,6 @@
 
 ## 2020-10-28
 - Simplify the config validation by using a declarative schema
+
+## 2020-10-28
+- Support passing secrets via a separate file for security

@@ -267,3 +267,6 @@
 
 ## 2020-10-26
 - Correct the default so it matches what the documentation says
+
+## 2020-10-28
+- Simplify the config validation by using a declarative schema

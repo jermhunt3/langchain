@@ -148,3 +148,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Support both YAML and JSON config formats for flexibility

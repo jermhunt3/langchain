@@ -150,3 +150,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Support optional config file path via env var for easier deployment

@@ -158,3 +158,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Improve test coverage for the helpers module to above 90%

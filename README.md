@@ -278,3 +278,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve logging so we can trace requests through the pipeline in production
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Implement proper cleanup of resources when the process receives SIGTERM

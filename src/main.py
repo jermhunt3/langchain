@@ -152,3 +152,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Support optional config file path via env var for easier deployment
+
+# Refactor error handling to use a custom exception hierarchy

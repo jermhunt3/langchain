@@ -273,3 +273,6 @@
 
 ## 2020-10-28
 - Support passing secrets via a separate file for security
+
+## 2020-10-30
+- Update dependencies and resolve compatibility warning from pytest

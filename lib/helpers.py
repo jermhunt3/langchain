@@ -160,3 +160,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Improve test coverage for the helpers module to above 90%
+
+# Improve performance by caching the result of the expensive lookup

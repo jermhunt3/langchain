@@ -154,3 +154,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Implement proper cleanup of resources when the process receives SIGTERM

@@ -150,3 +150,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Support both YAML and JSON config formats for flexibility
+
+# Adjust timeout and retry settings based on production observations

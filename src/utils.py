@@ -152,3 +152,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Adjust timeout and retry settings based on production observations
+
+# Support custom headers in the client for API key or auth tokens

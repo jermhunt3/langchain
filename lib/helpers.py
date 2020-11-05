@@ -164,3 +164,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Support optional config file path via env var for easier deployment
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

@@ -282,3 +282,6 @@
 
 ## 2020-11-09
 - Simplify the config validation by using a declarative schema
+
+## 2020-11-09
+- Handle the redirect response and follow it to get the final resource

@@ -184,3 +184,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Remove the deprecated wrapper and use the library API directly

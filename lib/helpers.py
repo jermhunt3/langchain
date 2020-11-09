@@ -168,3 +168,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Add a small delay between retries to avoid thundering herd
+
+# Correct the docstring to match the actual behavior of the function

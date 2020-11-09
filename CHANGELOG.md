@@ -285,3 +285,6 @@
 
 ## 2020-11-09
 - Handle the redirect response and follow it to get the final resource
+
+## 2020-11-09
+- Improve the startup time by lazy-loading the heavy modules

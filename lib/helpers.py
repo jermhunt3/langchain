@@ -166,3 +166,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Add a small delay between retries to avoid thundering herd

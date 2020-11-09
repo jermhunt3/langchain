@@ -279,3 +279,6 @@
 
 ## 2020-11-01
 - Fix race condition in the cache that could return stale data under load
+
+## 2020-11-09
+- Simplify the config validation by using a declarative schema

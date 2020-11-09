@@ -154,3 +154,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Support custom headers in the client for API key or auth tokens
+
+# Implement a small in-memory cache for the config to avoid re-reading

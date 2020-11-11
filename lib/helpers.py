@@ -172,3 +172,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Implement request ID propagation for better tracing across services
+
+# Handle timeout gracefully and return a clear error to the caller

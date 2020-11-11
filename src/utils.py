@@ -156,3 +156,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Clean up duplicate logic between the sync and async code paths

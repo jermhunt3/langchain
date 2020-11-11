@@ -160,3 +160,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Support loading config from multiple files with later overriding earlier
+
+# Implement a small in-memory cache for the config to avoid re-reading

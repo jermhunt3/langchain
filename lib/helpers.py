@@ -170,3 +170,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Correct the docstring to match the actual behavior of the function
+
+# Implement request ID propagation for better tracing across services

@@ -288,3 +288,6 @@
 
 ## 2020-11-09
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2020-11-11
+- Correct the default path used when no config file is specified

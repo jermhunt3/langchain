@@ -186,3 +186,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Remove the unused parameter that was left from an old refactor

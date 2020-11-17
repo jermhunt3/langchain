@@ -162,3 +162,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Improve logging so we can trace requests through the pipeline in production

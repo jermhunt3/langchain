@@ -294,3 +294,6 @@
 
 ## 2020-11-17
 - Clean up the formatting and run the linter on the changed files
+
+## 2020-11-17
+- Refactor error handling to use a custom exception hierarchy

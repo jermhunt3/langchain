@@ -160,3 +160,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Update documentation to reflect the new API and usage examples
+
+# Support passing secrets via a separate file for security

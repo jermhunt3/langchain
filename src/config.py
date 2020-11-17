@@ -188,3 +188,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Remove the unused parameter that was left from an old refactor
+
+# Refactor exports so the public API is clearer and easier to use

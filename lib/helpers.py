@@ -174,3 +174,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Refactor the client to use async context manager for the session

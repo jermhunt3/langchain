@@ -291,3 +291,6 @@
 
 ## 2020-11-11
 - Correct the default path used when no config file is specified
+
+## 2020-11-17
+- Clean up the formatting and run the linter on the changed files

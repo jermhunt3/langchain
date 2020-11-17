@@ -180,3 +180,5 @@
 # Handle missing optional field in the response without raising
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Improve the startup time by lazy-loading the heavy modules

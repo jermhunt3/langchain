@@ -297,3 +297,6 @@
 
 ## 2020-11-17
 - Refactor error handling to use a custom exception hierarchy
+
+## 2020-11-19
+- Implement proper backoff with jitter for the retry logic

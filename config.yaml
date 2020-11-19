@@ -182,3 +182,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Update dependencies and resolve compatibility warning from pytest

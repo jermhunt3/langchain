@@ -194,3 +194,5 @@
 # Refactor the client to use async context manager for the session
 
 # Clean up the formatting and run the linter on the changed files
+
+# Simplify the auth flow by using a single token source

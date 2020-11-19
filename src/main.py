@@ -164,3 +164,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Remove deprecated CLI flag and update docs to use the new option

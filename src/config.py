@@ -192,3 +192,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Refactor the client to use async context manager for the session
+
+# Clean up the formatting and run the linter on the changed files

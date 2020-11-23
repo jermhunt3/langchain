@@ -162,3 +162,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Support passing secrets via a separate file for security
+
+# Support custom headers in the client for API key or auth tokens

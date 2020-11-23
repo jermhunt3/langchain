@@ -168,3 +168,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Fix race condition in the cache that could return stale data under load
+
+# Add integration test that covers the full flow from request to response

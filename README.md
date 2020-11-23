@@ -282,3 +282,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Correct the default value for the feature flag in production
+
+- Add a smoke test that runs in CI to catch obvious regressions

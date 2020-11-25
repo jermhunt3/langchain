@@ -284,3 +284,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the default value for the feature flag in production
 
 - Add a smoke test that runs in CI to catch obvious regressions
+
+- Simplify the build script by using the same steps for dev and prod

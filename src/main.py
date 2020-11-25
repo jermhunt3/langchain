@@ -170,3 +170,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Add integration test that covers the full flow from request to response
+
+# Simplify the auth flow by using a single token source

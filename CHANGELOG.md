@@ -300,3 +300,6 @@
 
 ## 2020-11-19
 - Implement proper backoff with jitter for the retry logic
+
+## 2020-11-25
+- Adjust the threshold so we only log when it's actually an issue

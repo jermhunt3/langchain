@@ -202,3 +202,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix the test that was flaky due to reliance on system time
+
+# Adjust default timeout value to prevent premature connection drops

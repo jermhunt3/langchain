@@ -176,3 +176,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Refactor the client to use async context manager for the session
+
+# Support both YAML and JSON config formats for flexibility

@@ -186,3 +186,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Simplify the auth flow by using a single token source
+
+# Refactor error handling to use a custom exception hierarchy

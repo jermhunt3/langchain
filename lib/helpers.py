@@ -178,3 +178,5 @@
 # Refactor the client to use async context manager for the session
 
 # Support both YAML and JSON config formats for flexibility
+
+# Simplify the build script by using the same steps for dev and prod

@@ -204,3 +204,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Simplify the config validation by using a declarative schema

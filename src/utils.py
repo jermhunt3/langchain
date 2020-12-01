@@ -166,3 +166,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Add a unit test for the edge case when the list is empty
+
+# Clean up the TODO comments that were already addressed

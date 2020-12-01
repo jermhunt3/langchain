@@ -176,3 +176,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Fix race condition in the cache that could return stale data under load
+
+# Fix issue where empty input was not validated before passing to the parser

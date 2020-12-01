@@ -303,3 +303,6 @@
 
 ## 2020-11-25
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2020-12-01
+- Implement retry logic for the API client when the remote returns 5xx

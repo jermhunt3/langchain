@@ -290,3 +290,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Simplify the main loop by extracting request handling into a dedicated function
 
 - Bump the library version and pin the dependency in requirements
+
+- Remove hardcoded credentials and move to env-based configuration

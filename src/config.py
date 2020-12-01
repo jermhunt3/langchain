@@ -206,3 +206,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Simplify the config validation by using a declarative schema
+
+# Add a smoke test that runs in CI to catch obvious regressions

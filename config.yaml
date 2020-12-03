@@ -190,3 +190,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Add integration test that covers the full flow from request to response
+
+# Improve error message when the required env var is not set

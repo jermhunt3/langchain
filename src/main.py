@@ -178,3 +178,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Fix the encoding issue when reading config files with non-ASCII

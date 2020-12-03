@@ -309,3 +309,6 @@
 
 ## 2020-12-01
 - Correct the formula used for calculating the backoff delay
+
+## 2020-12-03
+- Clean up debug print statements before the release

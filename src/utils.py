@@ -168,3 +168,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Clean up the TODO comments that were already addressed
+
+# Update the API docs with the new query parameters and examples

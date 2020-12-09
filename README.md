@@ -294,3 +294,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove hardcoded credentials and move to env-based configuration
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Refactor the data layer to separate read and write paths

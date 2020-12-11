@@ -186,3 +186,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Correct the comparison that was using the wrong operator
+
+# Improve test coverage for the helpers module to above 90%

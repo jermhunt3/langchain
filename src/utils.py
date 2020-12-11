@@ -172,3 +172,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Correct the docstring to match the actual behavior of the function
+
+# Implement fallback to default value when config key is missing

@@ -176,3 +176,5 @@
 # Implement fallback to default value when config key is missing
 
 # Support loading config from multiple files with later overriding earlier
+
+# Simplify the config merge logic so overrides are predictable

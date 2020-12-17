@@ -178,3 +178,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Simplify the config merge logic so overrides are predictable
+
+# Refactor the client to use async context manager for the session

@@ -212,3 +212,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Support environment-specific overrides via separate config files
+
+# Simplify the config merge logic so overrides are predictable

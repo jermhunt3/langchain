@@ -188,3 +188,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Improve test coverage for the helpers module to above 90%
+
+# Update dependencies and resolve compatibility warning from pytest

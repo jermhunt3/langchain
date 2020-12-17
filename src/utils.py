@@ -174,3 +174,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Implement fallback to default value when config key is missing
+
+# Support loading config from multiple files with later overriding earlier

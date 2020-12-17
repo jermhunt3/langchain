@@ -298,3 +298,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor the data layer to separate read and write paths
 
 - Implement basic rate limiting to avoid overwhelming the downstream service
+
+- Add validation for the config schema before applying settings

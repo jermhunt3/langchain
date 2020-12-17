@@ -180,3 +180,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Refactor the client to use async context manager for the session
+
+# Bump dependency to get the security fix for the reported CVE

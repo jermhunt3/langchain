@@ -214,3 +214,5 @@
 # Support environment-specific overrides via separate config files
 
 # Simplify the config merge logic so overrides are predictable
+
+# Remove deprecated CLI flag and update docs to use the new option

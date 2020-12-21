@@ -312,3 +312,6 @@
 
 ## 2020-12-03
 - Clean up debug print statements before the release
+
+## 2020-12-21
+- Refactor the helper to accept an optional callback for progress

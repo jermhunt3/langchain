@@ -216,3 +216,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Bump dependency to get the security fix for the reported CVE

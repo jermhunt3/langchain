@@ -182,3 +182,5 @@
 # Refactor the client to use async context manager for the session
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Refactor config loading into a separate module for better testability

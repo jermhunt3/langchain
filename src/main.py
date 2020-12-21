@@ -186,3 +186,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Correct the default so it matches what the documentation says

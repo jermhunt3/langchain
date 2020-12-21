@@ -315,3 +315,6 @@
 
 ## 2020-12-21
 - Refactor the helper to accept an optional callback for progress
+
+## 2020-12-21
+- Correct the formula used for calculating the backoff delay

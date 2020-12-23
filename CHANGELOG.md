@@ -321,3 +321,6 @@
 
 ## 2020-12-21
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2020-12-23
+- Simplify the build script by using the same steps for dev and prod

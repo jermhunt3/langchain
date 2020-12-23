@@ -302,3 +302,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add validation for the config schema before applying settings
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Fix the ordering of middleware so auth runs before the handler

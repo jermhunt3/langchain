@@ -220,3 +220,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Handle the case when the external service returns an empty list
+
+# Bump the library version and pin the dependency in requirements

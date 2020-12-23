@@ -204,3 +204,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Support passing secrets via a separate file for security
+
+# Support loading config from multiple files with later overriding earlier

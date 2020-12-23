@@ -184,3 +184,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Refactor config loading into a separate module for better testability
+
+# Improve the default config so it works out of the box for dev

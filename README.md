@@ -304,3 +304,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Fix race condition in the cache that could return stale data under load

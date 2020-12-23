@@ -324,3 +324,6 @@
 
 ## 2020-12-23
 - Simplify the build script by using the same steps for dev and prod
+
+## 2020-12-23
+- Adjust the pool size to match the actual concurrency we need

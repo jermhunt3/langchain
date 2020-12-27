@@ -222,3 +222,5 @@
 # Handle the case when the external service returns an empty list
 
 # Bump the library version and pin the dependency in requirements
+
+# Handle the partial write case and retry the remaining bytes

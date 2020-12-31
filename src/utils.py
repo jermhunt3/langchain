@@ -186,3 +186,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve the default config so it works out of the box for dev
+
+# Handle missing optional field in the response without raising

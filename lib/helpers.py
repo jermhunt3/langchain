@@ -196,3 +196,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Support optional config file path via env var for easier deployment
+
+# Fix incorrect type hint that was causing mypy to fail in CI

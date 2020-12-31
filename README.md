@@ -308,3 +308,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix race condition in the cache that could return stale data under load
 
 - Add a comment explaining why we disable the linter on this line
+
+- Support loading config from multiple files with later overriding earlier

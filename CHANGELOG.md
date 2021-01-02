@@ -327,3 +327,6 @@
 
 ## 2020-12-23
 - Adjust the pool size to match the actual concurrency we need
+
+## 2021-01-02
+- Clean up the formatting and run the linter on the changed files

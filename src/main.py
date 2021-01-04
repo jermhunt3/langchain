@@ -194,3 +194,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Add validation for the config schema before applying settings
+
+# Refactor the main entry point to make it easier to test

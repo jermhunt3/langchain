@@ -188,3 +188,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Handle missing optional field in the response without raising
+
+# Simplify the config merge logic so overrides are predictable

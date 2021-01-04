@@ -226,3 +226,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Remove the temporary debug endpoint before the release

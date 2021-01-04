@@ -198,3 +198,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Correct typo in the error message shown when validation fails

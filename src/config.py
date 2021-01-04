@@ -228,3 +228,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Remove the temporary debug endpoint before the release
+
+# Update dependencies and resolve compatibility warning from pytest

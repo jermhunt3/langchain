@@ -330,3 +330,6 @@
 
 ## 2021-01-02
 - Clean up the formatting and run the linter on the changed files
+
+## 2021-01-04
+- Support loading config from multiple files with later overriding earlier

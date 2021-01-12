@@ -216,3 +216,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve the setup script to check for required tools before running
+
+# Remove redundant check that was already covered by the validator

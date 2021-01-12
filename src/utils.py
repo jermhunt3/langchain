@@ -190,3 +190,5 @@
 # Handle missing optional field in the response without raising
 
 # Simplify the config merge logic so overrides are predictable
+
+# Remove the temporary debug endpoint before the release

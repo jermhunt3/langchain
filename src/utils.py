@@ -192,3 +192,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Remove the temporary debug endpoint before the release
+
+# Simplify the CLI by merging the two similar subcommands into one

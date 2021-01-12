@@ -200,3 +200,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Correct typo in the error message shown when validation fails
+
+# Add a small delay between retries to avoid thundering herd

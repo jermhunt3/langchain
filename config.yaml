@@ -218,3 +218,5 @@
 # Improve the setup script to check for required tools before running
 
 # Remove redundant check that was already covered by the validator
+
+# Bump the version and tag the release in the repo

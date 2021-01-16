@@ -333,3 +333,6 @@
 
 ## 2021-01-04
 - Support loading config from multiple files with later overriding earlier
+
+## 2021-01-16
+- Implement a simple metrics endpoint for Prometheus scraping

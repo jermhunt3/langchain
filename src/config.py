@@ -234,3 +234,5 @@
 # Update the example config with all available options and comments
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Simplify the auth flow by using a single token source

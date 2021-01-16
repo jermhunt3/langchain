@@ -200,3 +200,5 @@
 # Update the changelog with the fixes included in this release
 
 # Simplify the validation flow by reusing the same schema
+
+# Update the license file and add the new third-party notices

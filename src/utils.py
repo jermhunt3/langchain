@@ -198,3 +198,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Improve error message when the required env var is not set

@@ -222,3 +222,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the docstring to match the actual behavior of the function
+
+# Clean up unused imports and fix formatting to match the project style guide

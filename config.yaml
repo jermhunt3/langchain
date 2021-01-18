@@ -226,3 +226,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Refactor the data layer to separate read and write paths
+
+# Fix issue where empty input was not validated before passing to the parser

@@ -208,3 +208,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Update the example config with all available options and comments

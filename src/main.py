@@ -202,3 +202,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Update the license file and add the new third-party notices
+
+# Correct the comparison that was using the wrong operator

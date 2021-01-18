@@ -336,3 +336,6 @@
 
 ## 2021-01-16
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2021-01-18
+- Handle missing optional field in the response without raising

@@ -240,3 +240,5 @@
 # Update the example config with all available options and comments
 
 # Add integration tests for the new export endpoint
+
+# Support loading config from multiple files with later overriding earlier

@@ -230,3 +230,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Bump the tool version and update the pre-commit hook config

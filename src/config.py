@@ -238,3 +238,5 @@
 # Simplify the auth flow by using a single token source
 
 # Update the example config with all available options and comments
+
+# Add integration tests for the new export endpoint

@@ -206,3 +206,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Fix issue where empty input was not validated before passing to the parser

@@ -314,3 +314,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Implement a simple metrics endpoint for Prometheus scraping
+
+- Simplify the dependency injection so it's easier to mock in tests

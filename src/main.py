@@ -208,3 +208,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Clean up leftover code from the previous implementation

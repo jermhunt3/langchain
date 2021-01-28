@@ -232,3 +232,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Bump the tool version and update the pre-commit hook config
+
+# Update the changelog with the fixes included in this release

@@ -339,3 +339,6 @@
 
 ## 2021-01-18
 - Handle missing optional field in the response without raising
+
+## 2021-01-28
+- Adjust the pool size to match the actual concurrency we need

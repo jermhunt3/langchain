@@ -342,3 +342,6 @@
 
 ## 2021-01-28
 - Adjust the pool size to match the actual concurrency we need
+
+## 2021-01-28
+- Add a note in the README about the breaking change in 2.0

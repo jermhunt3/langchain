@@ -200,3 +200,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Improve error message when the required env var is not set
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

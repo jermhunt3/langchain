@@ -318,3 +318,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Simplify the config merge logic so overrides are predictable
+
+- Handle the partial write case and retry the remaining bytes

@@ -212,3 +212,5 @@
 # Clean up leftover code from the previous implementation
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Improve error message when the required env var is not set

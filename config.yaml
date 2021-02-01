@@ -234,3 +234,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Update the changelog with the fixes included in this release
+
+# Bump version to 1.2.0 and add changelog entry for the new features

@@ -322,3 +322,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Handle the partial write case and retry the remaining bytes
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Remove the unused parameter that was left from an old refactor

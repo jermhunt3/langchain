@@ -214,3 +214,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Improve error message when the required env var is not set
+
+# Correct the docstring to match the actual behavior of the function

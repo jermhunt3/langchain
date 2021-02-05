@@ -218,3 +218,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Update the example config with all available options and comments
+
+# Bump dependency to get the security fix for the reported CVE

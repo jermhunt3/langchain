@@ -324,3 +324,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Remove the unused parameter that was left from an old refactor
+
+- Support custom headers in the client for API key or auth tokens

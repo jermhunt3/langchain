@@ -222,3 +222,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Add a comment explaining why we disable the linter on this line
+
+# Correct the default path used when no config file is specified

@@ -345,3 +345,6 @@
 
 ## 2021-01-28
 - Add a note in the README about the breaking change in 2.0
+
+## 2021-02-07
+- Add a unit test for the edge case when the list is empty

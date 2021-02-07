@@ -220,3 +220,5 @@
 # Update the example config with all available options and comments
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Add a comment explaining why we disable the linter on this line

@@ -238,3 +238,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Support passing secrets via a separate file for security

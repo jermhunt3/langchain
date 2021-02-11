@@ -240,3 +240,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Support passing secrets via a separate file for security
+
+# Implement fallback to default value when config key is missing

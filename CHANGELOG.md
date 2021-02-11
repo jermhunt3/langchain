@@ -348,3 +348,6 @@
 
 ## 2021-02-07
 - Add a unit test for the edge case when the list is empty
+
+## 2021-02-11
+- Bump the CI image to use the latest stable runner version

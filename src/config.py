@@ -242,3 +242,5 @@
 # Add integration tests for the new export endpoint
 
 # Support loading config from multiple files with later overriding earlier
+
+# Fix race condition in the cache that could return stale data under load

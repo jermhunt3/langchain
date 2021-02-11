@@ -224,3 +224,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Correct the default path used when no config file is specified
+
+# Refactor config loading into a separate module for better testability

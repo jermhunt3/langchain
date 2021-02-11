@@ -351,3 +351,6 @@
 
 ## 2021-02-11
 - Bump the CI image to use the latest stable runner version
+
+## 2021-02-11
+- Clean up duplicate logic between the sync and async code paths

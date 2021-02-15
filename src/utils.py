@@ -210,3 +210,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Clean up the formatting and run the linter on the changed files
+
+# Update documentation to reflect the new API and usage examples

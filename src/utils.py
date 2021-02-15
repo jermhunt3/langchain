@@ -208,3 +208,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Clean up the formatting and run the linter on the changed files

@@ -357,3 +357,6 @@
 
 ## 2021-02-15
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2021-02-15
+- Fix the memory leak in the long-running worker process

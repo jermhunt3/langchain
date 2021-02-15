@@ -354,3 +354,6 @@
 
 ## 2021-02-11
 - Clean up duplicate logic between the sync and async code paths
+
+## 2021-02-15
+- Improve the startup time by lazy-loading the heavy modules

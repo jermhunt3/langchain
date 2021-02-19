@@ -360,3 +360,6 @@
 
 ## 2021-02-15
 - Fix the memory leak in the long-running worker process
+
+## 2021-02-19
+- Refactor the parser to use a proper state machine instead of regex

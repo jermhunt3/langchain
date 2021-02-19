@@ -363,3 +363,6 @@
 
 ## 2021-02-19
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2021-02-19
+- Simplify the build script by using the same steps for dev and prod

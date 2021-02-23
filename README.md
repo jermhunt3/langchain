@@ -328,3 +328,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Support custom headers in the client for API key or auth tokens
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Refactor utils to use a single source of truth for default values

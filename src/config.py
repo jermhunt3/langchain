@@ -248,3 +248,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Fix the off-by-one error in the date range iterator
+
+# Implement request ID propagation for better tracing across services

@@ -214,3 +214,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Clean up the formatting and run the linter on the changed files
+
+# Support custom headers in the client for API key or auth tokens

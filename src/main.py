@@ -220,3 +220,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Fix the off-by-one error in the date range iterator
+
+# Improve performance by caching the result of the expensive lookup

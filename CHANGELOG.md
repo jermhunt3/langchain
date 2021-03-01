@@ -366,3 +366,6 @@
 
 ## 2021-02-19
 - Simplify the build script by using the same steps for dev and prod
+
+## 2021-03-01
+- Refactor the main entry point to make it easier to test

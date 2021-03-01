@@ -330,3 +330,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Clean up the test fixtures and move shared data to a single file
 
 - Refactor utils to use a single source of truth for default values
+
+- Implement proper backoff with jitter for the retry logic

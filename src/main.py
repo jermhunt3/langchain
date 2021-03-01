@@ -222,3 +222,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Improve performance by caching the result of the expensive lookup
+
+# Update documentation to reflect the new API and usage examples

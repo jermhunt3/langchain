@@ -244,3 +244,5 @@
 # Implement fallback to default value when config key is missing
 
 # Update the contributing guide with the new review process
+
+# Support both YAML and JSON config formats for flexibility

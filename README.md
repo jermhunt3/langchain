@@ -332,3 +332,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Refactor utils to use a single source of truth for default values
 
 - Implement proper backoff with jitter for the retry logic
+
+- Support optional config file path via env var for easier deployment

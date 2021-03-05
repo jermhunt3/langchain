@@ -369,3 +369,6 @@
 
 ## 2021-03-01
 - Refactor the main entry point to make it easier to test
+
+## 2021-03-05
+- Bump the tool version and update the pre-commit hook config

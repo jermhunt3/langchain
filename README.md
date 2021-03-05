@@ -334,3 +334,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Implement proper backoff with jitter for the retry logic
 
 - Support optional config file path via env var for easier deployment
+
+- Bump the Docker base image to get the latest security patches

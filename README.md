@@ -338,3 +338,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Bump the Docker base image to get the latest security patches
 
 - Add a note in the README about the breaking change in 2.0
+
+- Add integration tests for the new export endpoint

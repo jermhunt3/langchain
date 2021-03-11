@@ -340,3 +340,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add a note in the README about the breaking change in 2.0
 
 - Add integration tests for the new export endpoint
+
+- Correct the timestamp format to use ISO 8601 for consistency

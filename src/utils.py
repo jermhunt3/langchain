@@ -218,3 +218,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Update the API docs with the new query parameters and examples

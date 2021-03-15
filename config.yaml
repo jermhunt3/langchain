@@ -248,3 +248,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Add a note in the README about the breaking change in 2.0

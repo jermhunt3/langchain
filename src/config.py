@@ -252,3 +252,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Remove the deprecated wrapper and use the library API directly

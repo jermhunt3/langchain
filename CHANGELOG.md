@@ -372,3 +372,6 @@
 
 ## 2021-03-05
 - Bump the tool version and update the pre-commit hook config
+
+## 2021-03-15
+- Simplify the config merge logic so overrides are predictable

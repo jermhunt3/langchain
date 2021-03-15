@@ -224,3 +224,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Update documentation to reflect the new API and usage examples
+
+# Bump dependency to get the security fix for the reported CVE

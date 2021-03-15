@@ -226,3 +226,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Bump minimum Python version to 3.10 and update type hints accordingly

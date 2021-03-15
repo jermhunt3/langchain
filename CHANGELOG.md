@@ -375,3 +375,6 @@
 
 ## 2021-03-15
 - Simplify the config merge logic so overrides are predictable
+
+## 2021-03-15
+- Implement proper cleanup of resources when the process receives SIGTERM

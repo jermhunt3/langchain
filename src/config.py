@@ -254,3 +254,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Add a note in the README about the breaking change in 2.0

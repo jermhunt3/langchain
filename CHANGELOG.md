@@ -378,3 +378,6 @@
 
 ## 2021-03-15
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2021-03-17
+- Improve test coverage for the helpers module to above 90%

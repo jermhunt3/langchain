@@ -384,3 +384,6 @@
 
 ## 2021-03-19
 - Correct the logic that determined whether to use cache or not
+
+## 2021-03-19
+- Simplify error messages so they are actionable for the end user

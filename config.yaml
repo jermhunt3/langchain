@@ -256,3 +256,5 @@
 # Add validation for the config schema before applying settings
 
 # Fix the off-by-one error in the date range iterator
+
+# Refactor utils to use a single source of truth for default values

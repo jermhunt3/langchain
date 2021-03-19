@@ -252,3 +252,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Adjust timeout and retry settings based on production observations
+
+# Add validation for the config schema before applying settings

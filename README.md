@@ -348,3 +348,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Add validation for the config schema before applying settings
 
 - Fix the encoding issue when reading config files with non-ASCII
+
+- Remove the experimental feature that didn't make it into the release

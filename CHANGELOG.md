@@ -381,3 +381,6 @@
 
 ## 2021-03-17
 - Improve test coverage for the helpers module to above 90%
+
+## 2021-03-19
+- Correct the logic that determined whether to use cache or not

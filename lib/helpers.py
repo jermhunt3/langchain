@@ -236,3 +236,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Correct the comparison that was using the wrong operator
+
+# Support both YAML and JSON config formats for flexibility

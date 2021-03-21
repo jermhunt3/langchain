@@ -260,3 +260,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Handle connection reset by the peer without crashing the worker
+
+# Remove hardcoded credentials and move to env-based configuration

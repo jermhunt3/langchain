@@ -262,3 +262,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Adjust log level for noisy messages that were filling the logs

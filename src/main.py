@@ -236,3 +236,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Support optional config file path via env var for easier deployment
+
+# Fix race condition in the cache that could return stale data under load

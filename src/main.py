@@ -238,3 +238,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix race condition in the cache that could return stale data under load
+
+# Bump dependency to get the security fix for the reported CVE

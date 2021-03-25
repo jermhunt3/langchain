@@ -390,3 +390,6 @@
 
 ## 2021-03-25
 - Add a unit test for the edge case when the list is empty
+
+## 2021-03-25
+- Implement fallback to default value when config key is missing

@@ -242,3 +242,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Correct the default path used when no config file is specified

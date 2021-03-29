@@ -266,3 +266,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Improve the error recovery when the database connection is lost

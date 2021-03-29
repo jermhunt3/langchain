@@ -352,3 +352,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove the experimental feature that didn't make it into the release
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Handle the case when the external service returns an empty list

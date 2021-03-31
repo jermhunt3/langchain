@@ -242,3 +242,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Adjust default timeout value to prevent premature connection drops

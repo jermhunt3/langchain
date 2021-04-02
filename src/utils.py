@@ -230,3 +230,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Support config reload without restart via SIGHUP or file watch

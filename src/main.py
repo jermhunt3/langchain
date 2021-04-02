@@ -244,3 +244,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Update the changelog with the fixes included in this release

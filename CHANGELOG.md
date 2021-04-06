@@ -393,3 +393,6 @@
 
 ## 2021-03-25
 - Implement fallback to default value when config key is missing
+
+## 2021-04-06
+- Support loading config from multiple files with later overriding earlier

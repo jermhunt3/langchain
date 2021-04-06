@@ -232,3 +232,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Refactor the client to use async context manager for the session

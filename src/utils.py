@@ -234,3 +234,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Refactor the client to use async context manager for the session
+
+# Implement retry logic for the API client when the remote returns 5xx

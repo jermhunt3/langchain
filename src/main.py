@@ -250,3 +250,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Clean up the TODO comments that were already addressed
+
+# Refactor the client to use async context manager for the session

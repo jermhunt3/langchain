@@ -248,3 +248,5 @@
 # Update the changelog with the fixes included in this release
 
 # Add integration test that covers the full flow from request to response
+
+# Clean up the TODO comments that were already addressed

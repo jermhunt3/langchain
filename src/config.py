@@ -274,3 +274,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Correct the formula used for calculating the backoff delay
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

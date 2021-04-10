@@ -356,3 +356,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Handle the case when the external service returns an empty list
 
 - Fix race condition in the cache that could return stale data under load
+
+- Improve logging so we can trace requests through the pipeline in production

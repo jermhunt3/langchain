@@ -358,3 +358,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Fix race condition in the cache that could return stale data under load
 
 - Improve logging so we can trace requests through the pipeline in production
+
+- Correct the timestamp format to use ISO 8601 for consistency

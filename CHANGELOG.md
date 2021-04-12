@@ -396,3 +396,6 @@
 
 ## 2021-04-06
 - Support loading config from multiple files with later overriding earlier
+
+## 2021-04-12
+- Refactor the parser to use a proper state machine instead of regex

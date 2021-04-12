@@ -252,3 +252,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Refactor the client to use async context manager for the session
+
+# Refactor the main entry point to make it easier to test

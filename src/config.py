@@ -276,3 +276,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

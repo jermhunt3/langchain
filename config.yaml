@@ -264,3 +264,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Correct the default so it matches what the documentation says

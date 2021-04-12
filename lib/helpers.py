@@ -252,3 +252,5 @@
 # Correct the default value for the feature flag in production
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Update the example config with all available options and comments

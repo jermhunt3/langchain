@@ -360,3 +360,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve logging so we can trace requests through the pipeline in production
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Remove deprecated CLI flag and update docs to use the new option

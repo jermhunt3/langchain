@@ -399,3 +399,6 @@
 
 ## 2021-04-12
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2021-04-12
+- Update dependencies and resolve compatibility warning from pytest

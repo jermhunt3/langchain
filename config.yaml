@@ -266,3 +266,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Correct the default so it matches what the documentation says
+
+# Update the contributing guide with the new review process

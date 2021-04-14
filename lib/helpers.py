@@ -254,3 +254,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update the example config with all available options and comments
+
+# Fix the ordering of middleware so auth runs before the handler

@@ -256,3 +256,5 @@
 # Update the example config with all available options and comments
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Improve logging so we can trace requests through the pipeline in production

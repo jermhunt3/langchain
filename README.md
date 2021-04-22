@@ -364,3 +364,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Remove deprecated CLI flag and update docs to use the new option
 
 - Update documentation to reflect the new API and usage examples
+
+- Refactor exports so the public API is clearer and easier to use

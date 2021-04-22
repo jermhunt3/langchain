@@ -362,3 +362,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Remove deprecated CLI flag and update docs to use the new option
+
+- Update documentation to reflect the new API and usage examples

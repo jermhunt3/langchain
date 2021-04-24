@@ -258,3 +258,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Support custom headers in the client for API key or auth tokens

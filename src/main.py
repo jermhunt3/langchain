@@ -256,3 +256,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Handle connection reset by the peer without crashing the worker
+
+# Simplify the validation flow by reusing the same schema

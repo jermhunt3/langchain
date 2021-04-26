@@ -258,3 +258,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Simplify the validation flow by reusing the same schema
+
+# Add a small delay between retries to avoid thundering herd

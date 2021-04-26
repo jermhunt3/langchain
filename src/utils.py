@@ -240,3 +240,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix bug where the parser would hang on malformed input

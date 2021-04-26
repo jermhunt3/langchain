@@ -280,3 +280,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Bump the CI image to use the latest stable runner version
+
+# Fix incorrect type hint that was causing mypy to fail in CI

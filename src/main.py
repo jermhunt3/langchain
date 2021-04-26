@@ -260,3 +260,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Add a small delay between retries to avoid thundering herd
+
+# Implement proper backoff with jitter for the retry logic

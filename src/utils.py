@@ -242,3 +242,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Fix bug where the parser would hang on malformed input
+
+# Adjust timeout and retry settings based on production observations

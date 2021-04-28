@@ -262,3 +262,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Implement proper backoff with jitter for the retry logic
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

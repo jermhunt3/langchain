@@ -260,3 +260,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Support custom headers in the client for API key or auth tokens
+
+# Remove the deprecated wrapper and use the library API directly

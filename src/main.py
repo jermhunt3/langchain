@@ -266,3 +266,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Support passing options through the config file as well as CLI
+
+# Improve the error recovery when the database connection is lost

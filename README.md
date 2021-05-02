@@ -370,3 +370,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Improve the startup time by lazy-loading the heavy modules
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Update the changelog with the fixes included in this release

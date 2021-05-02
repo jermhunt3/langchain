@@ -246,3 +246,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Add a comment explaining why we disable the linter on this line
+
+# Bump the version and tag the release in the repo

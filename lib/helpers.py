@@ -268,3 +268,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Support environment-specific overrides via separate config files
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

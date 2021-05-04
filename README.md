@@ -372,3 +372,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Update dependencies and resolve compatibility warning from pytest
 
 - Update the changelog with the fixes included in this release
+
+- Correct the default value for the feature flag in production

@@ -286,3 +286,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Bump the CI image to use the latest stable runner version
+
+# Correct the default path used when no config file is specified

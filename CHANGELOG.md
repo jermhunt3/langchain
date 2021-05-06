@@ -402,3 +402,6 @@
 
 ## 2021-04-12
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2021-05-06
+- Clean up the deprecated alias and point callers to the new name

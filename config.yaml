@@ -276,3 +276,5 @@
 # Clean up debug print statements before the release
 
 # Improve the default config so it works out of the box for dev
+
+# Clean up the TODO comments that were already addressed

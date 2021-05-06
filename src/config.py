@@ -284,3 +284,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Bump the CI image to use the latest stable runner version

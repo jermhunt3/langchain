@@ -268,3 +268,5 @@
 # Support passing options through the config file as well as CLI
 
 # Improve the error recovery when the database connection is lost
+
+# Fix the encoding issue when reading config files with non-ASCII

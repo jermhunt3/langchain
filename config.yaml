@@ -280,3 +280,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Correct the comparison that was using the wrong operator
+
+# Improve the startup time by lazy-loading the heavy modules

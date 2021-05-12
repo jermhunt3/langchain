@@ -290,3 +290,5 @@
 # Correct the default path used when no config file is specified
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Adjust the threshold so we only log when it's actually an issue

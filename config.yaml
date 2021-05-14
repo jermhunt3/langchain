@@ -282,3 +282,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Correct the docstring to match the actual behavior of the function

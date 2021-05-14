@@ -274,3 +274,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Clean up debug print statements before the release
+
+# Implement fallback to default value when config key is missing

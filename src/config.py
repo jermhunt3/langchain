@@ -292,3 +292,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Improve test coverage for the helpers module to above 90%

@@ -405,3 +405,6 @@
 
 ## 2021-05-06
 - Clean up the deprecated alias and point callers to the new name
+
+## 2021-05-14
+- Simplify the config merge logic so overrides are predictable

@@ -276,3 +276,5 @@
 # Clean up debug print statements before the release
 
 # Implement fallback to default value when config key is missing
+
+# Clean up duplicate logic between the sync and async code paths

@@ -294,3 +294,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Improve test coverage for the helpers module to above 90%
+
+# Add validation for the config schema before applying settings

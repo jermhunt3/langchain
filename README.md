@@ -376,3 +376,5 @@ LangChain helps developers build applications powered by LLMs through a standard
 - Correct the default value for the feature flag in production
 
 - Improve test coverage for the helpers module to above 90%
+
+- Refactor the data layer to separate read and write paths

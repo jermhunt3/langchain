@@ -296,3 +296,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Add validation for the config schema before applying settings
+
+# Update the API docs with the new query parameters and examples

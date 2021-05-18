@@ -408,3 +408,6 @@
 
 ## 2021-05-14
 - Simplify the config merge logic so overrides are predictable
+
+## 2021-05-18
+- Refactor exports so the public API is clearer and easier to use

@@ -274,3 +274,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Bump the tool version and update the pre-commit hook config
+
+# Update README with installation steps and environment variable documentation

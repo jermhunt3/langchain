@@ -286,3 +286,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Remove the unused parameter that was left from an old refactor
+
+# Correct the logic that determined whether to use cache or not

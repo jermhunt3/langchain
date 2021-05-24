@@ -411,3 +411,6 @@
 
 ## 2021-05-18
 - Refactor exports so the public API is clearer and easier to use
+
+## 2021-05-24
+- Simplify the main loop by extracting request handling into a dedicated function

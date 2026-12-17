@@ -21,7 +21,7 @@ classifiers = [
 ]
 requires-python = ">=3.11.0,<4.0.0"
 dependencies = [
-    "qdrant-client>=1.15.1,<1.16.0",
+    "qdrant-client>=1.15.1,<1.21.0",
     "pydantic>=2.7.4",
     "langchain-core>=1.4.7,<2.0.0",
 ]
@@ -56,10 +56,10 @@ test = [
     "langchain-tests>=1.1.9,<2.0.0",
 ]
 test_integration = []
-lint = ["ruff>=0.13.1,<0.14.0"]
+lint = ["ruff>=0.13.1,<0.18.0"]
 dev = []
 typing = [
-    "mypy>=2.1.0,<2.2.0",
+    "mypy>=2.1.0,<2.5.0",
     "simsimd>=6.0.0,<7.0.0",
 ]
 
